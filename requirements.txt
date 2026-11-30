@@ -1,0 +1,9 @@
+llama-cpp-python>=0.3.0
+numpy
+pypdf
+pdfplumber
+requests
+reportlab
+python-docx
+streamlit
+pytest
