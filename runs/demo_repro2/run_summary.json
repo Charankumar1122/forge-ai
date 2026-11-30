@@ -1,0 +1,80 @@
+{
+  "models": {
+    "worker": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "judge": "llama-3.2-3b-instruct-q4_k_m.gguf"
+  },
+  "tools_attached": [],
+  "tools_rejected": [
+    {
+      "name": "csv_lookup",
+      "reason": "prerequisite missing: no CSV document supplied"
+    },
+    {
+      "name": "calculator",
+      "reason": "no trigger word for this tool appears in the brief"
+    },
+    {
+      "name": "weather",
+      "reason": "no trigger word for this tool appears in the brief"
+    },
+    {
+      "name": "current_date",
+      "reason": "no trigger word for this tool appears in the brief"
+    }
+  ],
+  "eval_stats": {
+    "answerable": 6,
+    "multi_doc": 3,
+    "ambiguous": 2,
+    "out_of_scope": 6,
+    "total": 17,
+    "dev": 12,
+    "holdout": 5
+  },
+  "checkpoint": {
+    "mode": "auto",
+    "edited": false
+  },
+  "tournament": null,
+  "stopped": "max iterations reached",
+  "budget": {
+    "tokens_used": 54806,
+    "llm_calls": 141,
+    "cache_hits": 72,
+    "llm_seconds": 1381.7,
+    "elapsed_seconds": 1020.8
+  },
+  "final_scorecard": {
+    "n_cases": 17,
+    "pass_rate": 0.765,
+    "dev_pass_rate": 0.833,
+    "holdout_pass_rate": 0.6,
+    "n_dev": 12,
+    "n_holdout": 5,
+    "by_category": {
+      "ambiguous": {
+        "n": 2,
+        "pass_rate": 1.0
+      },
+      "answerable": {
+        "n": 6,
+        "pass_rate": 1.0
+      },
+      "multi_doc": {
+        "n": 3,
+        "pass_rate": 0.333
+      },
+      "out_of_scope": {
+        "n": 6,
+        "pass_rate": 0.667
+      }
+    },
+    "groundedness_rate(answerable)": 0.909,
+    "hallucinations": 2,
+    "refusal_recall(oos)": 0.667,
+    "refusal_precision": 0.8,
+    "wrong_refusals": 1,
+    "mean_facts_hit(answerable)": 0.864,
+    "mean_latency_s": 19.81
+  }
+}

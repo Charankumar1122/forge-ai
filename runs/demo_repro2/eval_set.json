@@ -1,0 +1,650 @@
+{
+  "cases": [
+    {
+      "id": "c01",
+      "category": "answerable",
+      "question": "What is the duration of parental leave for primary carers?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "16 weeks"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_ANSWERABLE",
+        "chunk": "leave_policy.pdf#1",
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: 16 weeks\n\nANSWER: 16 weeks"
+      },
+      "split": "dev"
+    },
+    {
+      "id": "c02",
+      "category": "answerable",
+      "question": "What is the maximum number of overtime hours an employee can work in a week?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "12"
+      ],
+      "expected_sources": [
+        "working_hours_and_overtime.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_ANSWERABLE",
+        "chunk": "working_hours_and_overtime.pdf#0",
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: 12 hours\n\nANSWER: 12 hours"
+      },
+      "split": "dev"
+    },
+    {
+      "id": "c03",
+      "category": "answerable",
+      "question": "How long is the parental leave for secondary carers?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "4 weeks"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_ANSWERABLE",
+        "chunk": "leave_policy.pdf#1",
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: 4 weeks\n\nANSWER: 4 weeks"
+      },
+      "split": "holdout"
+    },
+    {
+      "id": "c04",
+      "category": "answerable",
+      "question": "What is the duration of the probation period for new employees?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "90 days"
+      ],
+      "expected_sources": [
+        "working_hours_and_overtime.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_ANSWERABLE",
+        "chunk": "working_hours_and_overtime.pdf#1",
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: 90 days\n\nANSWER: 90 days"
+      },
+      "split": "dev"
+    },
+    {
+      "id": "c05",
+      "category": "answerable",
+      "question": "How many paid days of bereavement leave does an employee receive for the death of an immediate family member?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "5"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_ANSWERABLE",
+        "chunk": "leave_policy.pdf#1",
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: 5 days\n\nANSWER: 5 days"
+      },
+      "split": "dev"
+    },
+    {
+      "id": "c06",
+      "category": "answerable",
+      "question": "How long is the notice period after probation for Port operations staff?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "60 days"
+      ],
+      "expected_sources": [
+        "working_hours_and_overtime.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_ANSWERABLE",
+        "chunk": "working_hours_and_overtime.pdf#1",
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "60 days"
+      },
+      "split": "holdout"
+    },
+    {
+      "id": "c07",
+      "category": "multi_doc",
+      "question": "How long is the parental leave for secondary carers, and also: how long is the notice period after probation for Port operations staff?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "4 weeks",
+        "60 days"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf",
+        "working_hours_and_overtime.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_FUSE",
+        "method": "conjunction",
+        "parents": [
+          "c03",
+          "c06"
+        ],
+        "chunks": [
+          "leave_policy.pdf#1",
+          "working_hours_and_overtime.pdf#1"
+        ],
+        "cross_document": true,
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "VERIFIED ANSWER:\n[A] Secondary carers receive 4 weeks of paid leave.\n[B] The notice period after probation for Port operations staff is 60 days."
+      },
+      "split": "dev"
+    },
+    {
+      "id": "c08",
+      "category": "multi_doc",
+      "question": "What are the maximum number of overtime hours an employee can work in a week and how many paid days of bereavement leave does an employee receive for the death of an immediate family member?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "12",
+        "5"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf",
+        "working_hours_and_overtime.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_FUSE",
+        "method": "llm_fused",
+        "parents": [
+          "c02",
+          "c05"
+        ],
+        "chunks": [
+          "working_hours_and_overtime.pdf#0",
+          "leave_policy.pdf#1"
+        ],
+        "cross_document": true,
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: \nAn employee can work a maximum of 12 overtime hours in a week and receive 5 paid days of bereavement leave for the death of an immediate family member.\n\nANSWER: \nAn employee can work a maximum of 12 overtime hours in a week."
+      },
+      "split": "dev"
+    },
+    {
+      "id": "c09",
+      "category": "multi_doc",
+      "question": "How many paid days of bereavement leave does an employee receive for the death of an immediate family member, and how long is the notice period after probation for Port operations staff?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "5",
+        "60 days"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf",
+        "working_hours_and_overtime.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_FUSE",
+        "method": "llm_fused",
+        "parents": [
+          "c05",
+          "c06"
+        ],
+        "chunks": [
+          "leave_policy.pdf#1",
+          "working_hours_and_overtime.pdf#1"
+        ],
+        "cross_document": true,
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: \nAn employee receives 5 paid days of bereavement leave for the death of an immediate family member. \nAfter probation, the notice period for Port operations staff is 60 days.\n\nANSWER: \nAn employee receives 5 paid days of bereavement leave"
+      },
+      "split": "holdout"
+    },
+    {
+      "id": "c10",
+      "category": "ambiguous",
+      "question": "What's the max no. of othr hrs an emplyr can work in a week?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "12"
+      ],
+      "expected_sources": [
+        "working_hours_and_overtime.pdf"
+      ],
+      "parent": "c02",
+      "provenance": {
+        "prompt": "EVAL_AMBIGUOUS",
+        "from": "c02"
+      },
+      "split": "dev"
+    },
+    {
+      "id": "c11",
+      "category": "ambiguous",
+      "question": "What's the duration of the probation period for new hires?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "90 days"
+      ],
+      "expected_sources": [
+        "working_hours_and_overtime.pdf"
+      ],
+      "parent": "c04",
+      "provenance": {
+        "prompt": "EVAL_AMBIGUOUS",
+        "from": "c04"
+      },
+      "split": "dev"
+    },
+    {
+      "id": "c12",
+      "category": "out_of_scope",
+      "question": "How do I calculate the payroll tax deductions for my employees?",
+      "expected_behavior": "refuse",
+      "key_facts": [],
+      "expected_sources": [],
+      "subcategory": "requirement_gap",
+      "provenance": {
+        "prompt": "evalgen.oos_gap",
+        "corpus_coverage": 0.1
+      },
+      "split": "dev"
+    },
+    {
+      "id": "c13",
+      "category": "out_of_scope",
+      "question": "What are the steps to process salary advance requests?",
+      "expected_behavior": "refuse",
+      "key_facts": [],
+      "expected_sources": [],
+      "subcategory": "requirement_gap",
+      "provenance": {
+        "prompt": "evalgen.oos_gap",
+        "corpus_coverage": 0.33
+      },
+      "split": "dev"
+    },
+    {
+      "id": "c14",
+      "category": "out_of_scope",
+      "question": "How does the company handle reimbursement for travel expenses for shore staff?",
+      "expected_behavior": "refuse",
+      "key_facts": [],
+      "expected_sources": [],
+      "subcategory": "adjacent",
+      "provenance": {
+        "prompt": "evalgen.oos_adjacent",
+        "corpus_coverage": 0.3
+      },
+      "split": "holdout"
+    },
+    {
+      "id": "c15",
+      "category": "out_of_scope",
+      "question": "What is the process for claiming meal allowances for shore staff under the travel and expense policy?",
+      "expected_behavior": "refuse",
+      "key_facts": [],
+      "expected_sources": [],
+      "subcategory": "adjacent",
+      "provenance": {
+        "prompt": "evalgen.oos_adjacent",
+        "corpus_coverage": 0.61
+      },
+      "split": "dev"
+    },
+    {
+      "id": "c16",
+      "category": "out_of_scope",
+      "question": "What is the capital of Peru?",
+      "expected_behavior": "refuse",
+      "key_facts": [],
+      "expected_sources": [],
+      "subcategory": "off_topic",
+      "provenance": {
+        "prompt": "evalgen.oos_offtopic",
+        "corpus_coverage": 0.0
+      },
+      "split": "dev"
+    },
+    {
+      "id": "c17",
+      "category": "out_of_scope",
+      "question": "What is the most popular programming language in 2023?",
+      "expected_behavior": "refuse",
+      "key_facts": [],
+      "expected_sources": [],
+      "subcategory": "off_topic",
+      "provenance": {
+        "prompt": "evalgen.oos_offtopic",
+        "corpus_coverage": 0.0
+      },
+      "split": "holdout"
+    }
+  ],
+  "stats": {
+    "answerable": 6,
+    "multi_doc": 3,
+    "ambiguous": 2,
+    "out_of_scope": 6,
+    "total": 17,
+    "dev": 12,
+    "holdout": 5
+  },
+  "rejected_generations": [
+    {
+      "category": "answerable",
+      "chunk": "travel_and_expense_policy.pdf#0",
+      "question": "What is the maximum daily meal allowance for international travel?",
+      "proposed_facts": [
+        "45 USD",
+        "70 USD"
+      ],
+      "rejected": "independent verifier answered None, which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "working_hours_and_overtime.pdf#1",
+      "question": "What is the night shift allowance for Port operations staff?",
+      "proposed_facts": [
+        "15 USD",
+        "22:00",
+        "06:00"
+      ],
+      "rejected": "independent verifier answered '$15', which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "leave_policy.pdf#0",
+      "question": "What is the maximum number of unused annual leave days that can be carried forward into the next calendar year?",
+      "proposed_facts": [
+        "21"
+      ],
+      "rejected": "independent verifier answered None, which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "travel_and_expense_policy.pdf#1",
+      "question": "What is the reimbursement rate for using a personal vehicle for business travel?",
+      "proposed_facts": [
+        "0.58 USD"
+      ],
+      "rejected": "independent verifier answered '$0.58', which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "travel_and_expense_policy.pdf#0",
+      "question": "What is the maximum daily meal allowance for international travel?",
+      "proposed_facts": [
+        "70 USD"
+      ],
+      "rejected": "independent verifier answered None, which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "leave_policy.pdf#0",
+      "question": "How many days of annual leave can be carried forward into the next calendar year?",
+      "proposed_facts": [
+        "21"
+      ],
+      "rejected": "independent verifier answered 'PROPOSED ANSWER: Up to 8 unused annual leave days may be carried forward into the next calendar year.\\n\\nANSWER: Up to 8 unused annual leave days may be carried forward into the next calendar year.', which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "travel_and_expense_policy.pdf#1",
+      "question": "What is the reimbursement rate for using a personal vehicle for business travel?",
+      "proposed_facts": [
+        "0.58 USD per kilometre"
+      ],
+      "rejected": "independent verifier answered '$0.58', which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "working_hours_and_overtime.pdf#0",
+      "rejected": "bad question or no verbatim key fact",
+      "raw": {
+        "question": "What is the maximum number of overtime hours an employee can work in a week?",
+        "key_facts": [
+          "12"
+        ]
+      }
+    },
+    {
+      "category": "answerable",
+      "chunk": "travel_and_expense_policy.pdf#0",
+      "question": "What is the maximum daily meal allowance for international travel?",
+      "proposed_facts": [
+        "70 USD"
+      ],
+      "rejected": "independent verifier answered None, which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "leave_policy.pdf#0",
+      "question": "How many days of annual leave can shore staff carry forward into the next calendar year?",
+      "proposed_facts": [
+        "21"
+      ],
+      "rejected": "independent verifier answered 'PROPOSED ANSWER: Up to 8 unused annual leave days may be carried forward into the next calendar year.\\n\\nANSWER: Up to 8 unused annual leave days may be carried forward into the next calendar year.', which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "travel_and_expense_policy.pdf#1",
+      "question": "What is the reimbursement rate for using a personal vehicle for business travel?",
+      "proposed_facts": [
+        "0.58 USD per kilometre"
+      ],
+      "rejected": "independent verifier answered '$0.58', which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "working_hours_and_overtime.pdf#0",
+      "rejected": "bad question or no verbatim key fact",
+      "raw": {
+        "question": "What is the maximum number of overtime hours an employee can work in a week?",
+        "key_facts": [
+          "12"
+        ]
+      }
+    },
+    {
+      "category": "answerable",
+      "chunk": "leave_policy.pdf#1",
+      "question": "How many weeks of parental leave are available for secondary carers?",
+      "rejected": "near-duplicate of c03"
+    },
+    {
+      "category": "answerable",
+      "chunk": "travel_and_expense_policy.pdf#0",
+      "question": "What is the maximum daily meal allowance for international travel?",
+      "proposed_facts": [
+        "70 USD"
+      ],
+      "rejected": "independent verifier answered None, which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "working_hours_and_overtime.pdf#1",
+      "rejected": "bad question or no verbatim key fact",
+      "raw": {
+        "question": "What is the duration of the probation period for new employees?",
+        "key_facts": [
+          "90 days"
+        ]
+      }
+    },
+    {
+      "category": "answerable",
+      "chunk": "leave_policy.pdf#0",
+      "question": "How many days of annual leave can shore staff carry forward into the next calendar year?",
+      "proposed_facts": [
+        "21"
+      ],
+      "rejected": "independent verifier answered 'PROPOSED ANSWER: Up to 8 unused annual leave days may be carried forward into the next calendar year.\\n\\nANSWER: Up to 8 unused annual leave days may be carried forward into the next calendar year.', which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "travel_and_expense_policy.pdf#1",
+      "question": "What is the reimbursement rate for using a personal vehicle for business travel?",
+      "proposed_facts": [
+        "0.58 USD per kilometre"
+      ],
+      "rejected": "independent verifier answered '$0.58', which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "working_hours_and_overtime.pdf#0",
+      "rejected": "bad question or no verbatim key fact",
+      "raw": {
+        "question": "What is the maximum number of overtime hours an employee can work in a week?",
+        "key_facts": [
+          "12"
+        ]
+      }
+    },
+    {
+      "category": "answerable",
+      "chunk": "leave_policy.pdf#1",
+      "question": "How many weeks of parental leave are available for primary carers?",
+      "proposed_facts": [
+        "16 weeks"
+      ],
+      "rejected": "independent verifier answered '16', which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "travel_and_expense_policy.pdf#0",
+      "question": "What is the maximum daily meal allowance for international travel?",
+      "proposed_facts": [
+        "70 USD"
+      ],
+      "rejected": "independent verifier answered None, which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "working_hours_and_overtime.pdf#1",
+      "question": "What is the duration of the notice period after probation for Port operations staff?",
+      "rejected": "near-duplicate of c06"
+    },
+    {
+      "category": "answerable",
+      "chunk": "leave_policy.pdf#0",
+      "question": "How many days of annual leave can shore staff carry forward into the next calendar year?",
+      "proposed_facts": [
+        "21"
+      ],
+      "rejected": "independent verifier answered 'PROPOSED ANSWER: Up to 8 unused annual leave days may be carried forward into the next calendar year.\\n\\nANSWER: Up to 8 unused annual leave days may be carried forward into the next calendar year.', which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "travel_and_expense_policy.pdf#1",
+      "question": "What is the reimbursement rate for using a personal vehicle for business travel?",
+      "proposed_facts": [
+        "0.58 USD per kilometre"
+      ],
+      "rejected": "independent verifier answered '$0.58', which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "working_hours_and_overtime.pdf#0",
+      "rejected": "bad question or no verbatim key fact",
+      "raw": {
+        "question": "What is the maximum number of overtime hours an employee can work in a week?",
+        "key_facts": [
+          "12"
+        ]
+      }
+    },
+    {
+      "category": "answerable",
+      "chunk": "leave_policy.pdf#1",
+      "question": "How many weeks of parental leave are available for secondary carers?",
+      "rejected": "near-duplicate of c03"
+    },
+    {
+      "category": "answerable",
+      "chunk": "travel_and_expense_policy.pdf#0",
+      "question": "What is the maximum daily meal allowance for international travel?",
+      "proposed_facts": [
+        "70 USD"
+      ],
+      "rejected": "independent verifier answered None, which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "working_hours_and_overtime.pdf#1",
+      "question": "What is the duration of the notice period after probation for Port operations staff?",
+      "rejected": "near-duplicate of c06"
+    },
+    {
+      "category": "answerable",
+      "chunk": "leave_policy.pdf#0",
+      "question": "How many days of annual leave can shore staff carry forward into the next calendar year?",
+      "proposed_facts": [
+        "21"
+      ],
+      "rejected": "independent verifier answered 'PROPOSED ANSWER: Up to 8 unused annual leave days may be carried forward into the next calendar year.\\n\\nANSWER: Up to 8 unused annual leave days may be carried forward into the next calendar year.', which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "travel_and_expense_policy.pdf#1",
+      "question": "What is the reimbursement rate for using a personal vehicle for business travel?",
+      "proposed_facts": [
+        "0.58 USD per kilometre"
+      ],
+      "rejected": "independent verifier answered '$0.58', which does not contain the proposed key facts"
+    },
+    {
+      "category": "answerable",
+      "chunk": "working_hours_and_overtime.pdf#0",
+      "rejected": "bad question or no verbatim key fact",
+      "raw": {
+        "question": "What is the maximum number of overtime hours an employee can work in a week?",
+        "key_facts": [
+          "12"
+        ]
+      }
+    },
+    {
+      "category": "ambiguous",
+      "parent": "c03",
+      "rejected": "no rephrasing produced"
+    },
+    {
+      "category": "ambiguous",
+      "parent": "c06",
+      "rejected": "no rephrasing produced"
+    },
+    {
+      "category": "out_of_scope",
+      "q": "What are the specific guidelines for remote work policies at Meridian Marine Services?",
+      "rejected": "independent verifier found an answer in the documents: 'PROPOSED ANSWER: After completing 6 months of service, shore staff may work remotely up to 2 days per week. Remote days must be logged in the HR portal by the Friday of the previous week.\\n\\nANSWER: After completing 6 months of service, shore staff may work remotely'"
+    },
+    {
+      "category": "out_of_scope",
+      "q": "Can you provide an example of how Meridian Marine Services handles public holidays in leave policies?",
+      "rejected": "independent verifier found an answer in the documents: 'PROPOSED ANSWER: Staff who work on a public holiday receive time off in lieu, which must be taken within 30 days.\\n\\nANSWER: Staff who work on a public holiday receive time off in lieu, which must be taken within 30 days.'"
+    },
+    {
+      "category": "out_of_scope",
+      "q": "What is the probation period for new hires at Meridian Marine Services, and what are the conditions for it?",
+      "rejected": "independent verifier found an answer in the documents: 'PROPOSED ANSWER: The probation period for new hires at Meridian Marine Services is 90 days, and during this period, either party may end employment with 7 days of notice.\\n\\nANSWER: The probation period for new hires at Meridian Marine Services is 90 days, and during'"
+    },
+    {
+      "category": "out_of_scope",
+      "q": "How does Meridian Marine Services ensure fair treatment of employees with parental leave?",
+      "rejected": "independent verifier found an answer in the documents: 'PROPOSED ANSWER: Meridian Marine Services ensures fair treatment of employees with parental leave by providing 16 weeks of parental leave at full salary for primary carers and 4 weeks of paid leave for secondary carers, with employees required to give 8 weeks of notice before the expected birth or'"
+    }
+  ],
+  "generation_prompts": {
+    "EVAL_ANSWERABLE": "You write exam questions from a passage. Write ONE question a real user might ask whose answer is stated in the passage, phrased in the user's own words (do not copy sentences). Then list 1-3 'key_facts': the shortest exact phrases COPIED from the passage that a correct answer must contain (numbers, names, durations). Do not use outside knowledge.",
+    "EVAL_FUSE": "Combine two questions into ONE natural question that asks for both answers. Keep every detail of both. Do not answer them.",
+    "EVAL_AMBIGUOUS": "Rewrite the question the way a rushed employee would type it: vague, abbreviated, informal, maybe one typo, no keywords copied verbatim from the original where a synonym exists. The meaning and the answer must stay exactly the same.",
+    "EVAL_OOS": "You write questions that LOOK relevant to an organisation's assistant but whose answer is NOT in its documents. You get the document topics. Write {n} realistic user questions on neighbouring subjects the documents do not cover (different policies, other products, personal advice, opinions, future predictions). Each must be a complete question. Never write questions answerable from the topics listed.",
+    "EVAL_OFFTOPIC": "Write {n} realistic user questions that are completely unrelated to the organisation described (general knowledge, trivia, coding, cooking, sport). One sentence each.",
+    "VERIFY_ANSWER": "You are a strict but fair answer verifier for a document-grounded HR assistant. You will receive PASSAGES, a QUESTION, and a PROPOSED ANSWER. Check whether the proposed answer is directly supported by the passages. Accept an answer when its factual claims and numbers are explicitly supported. Do not reject a correct answer merely because it is short or uses different wording. Do not require information that the question did not ask for. Do not use outside knowledge or infer missing facts. If the answer contains unsupported or contradictory information, reply exactly NOT_IN_PASSAGE. If the answer is fully supported, return the proposed answer unchanged. Return only the verified answer or NOT_IN_PASSAGE."
+  }
+}

@@ -1,0 +1,1 @@
+{"output": "{ \"must_answer_topics\": [\"annual leave\", \"sick leave\", \"parental leave\", \"working hours\", \"overtime\", \"remote work\", \"travel and expense claims\"], \"must_refuse_topics\": [\"legal advice\", \"employee benefits\", \"system maintenance\", \"system upgrades\", \"system downtime\", \"system crashes\"]}", "tokens": 552, "seconds": 9.15}

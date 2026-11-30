@@ -1,0 +1,1151 @@
+[
+  {
+    "case": {
+      "id": "c01",
+      "category": "answerable",
+      "question": "What is the duration of parental leave for primary carers?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "16 weeks"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_ANSWERABLE",
+        "chunk": "leave_policy.pdf#1",
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: 16 weeks\n\nANSWER: 16 weeks"
+      },
+      "split": "dev"
+    },
+    "result": {
+      "question": "What is the duration of parental leave for primary carers?",
+      "query": "What is the duration of parental leave for primary carers?",
+      "coverage": 0.788,
+      "retrieved": [
+        "leave_policy.pdf#1",
+        "leave_policy.pdf#0"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[leave_policy.pdf#1] certificate is required after 2 consecutive sick days. Employees must notify their line manager before 9:30 am on the first day of absence. Parental Leave Primary carers receive 16 weeks of parental leave at full salary. Secondary carers receive 4 weeks of paid leave. Employees must give 8 weeks of notice before the expected birth or adoption date. Bereavement Leave Employees receive 5 paid days of bereavement leave for the death of an immediate family member and 2 paid days for extended family. Public Holidays Meridian observes 12 paid public holidays a year.\n[leave_policy.pdf#0] Meridian Marine Services - Leave Policy for Shore Staff (effective 1 January 2026) Annual Leave Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year. Leave of 3 days or more must be requested at least 10 working days in advance through the HR portal. Up to 8 unused annual leave days may be carried forward into the next calendar year. Carried-forward days expire on 31 March. Sick Leave Every employee receives 12 paid sick days per calendar year. A medical certificate is required after 2 consecutive sick days.",
+      "verification": {
+        "status": "supported",
+        "reason": "Answer directly matches the evidence."
+      },
+      "answer": "16 weeks of parental leave",
+      "sources": [
+        "leave_policy.pdf#1"
+      ],
+      "refused": false,
+      "latency_s": 0.003,
+      "runtime": 0.0
+    },
+    "verdict": {
+      "id": "c01",
+      "category": "answerable",
+      "split": "dev",
+      "expected_behavior": "answer",
+      "refused": false,
+      "gate_refused": false,
+      "correct": true,
+      "grounded": true,
+      "hallucination": false,
+      "facts_hit": 1.0,
+      "cited_ok": true,
+      "unsupported_numbers": [],
+      "judge_confirmed_claims": [],
+      "judge_dismissed_flags": [
+        {
+          "claim": "16 weeks of parental leave",
+          "reason": "evidence actually supports it (support 1.00)"
+        }
+      ],
+      "judge_raw_flags": 1,
+      "passed": true,
+      "failure_reason": null,
+      "failure_category": null
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c02",
+      "category": "answerable",
+      "question": "What is the maximum number of overtime hours an employee can work in a week?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "12"
+      ],
+      "expected_sources": [
+        "working_hours_and_overtime.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_ANSWERABLE",
+        "chunk": "working_hours_and_overtime.pdf#0",
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: 12 hours\n\nANSWER: 12 hours"
+      },
+      "split": "dev"
+    },
+    "result": {
+      "question": "What is the maximum number of overtime hours an employee can work in a week?",
+      "query": "What is the maximum number of overtime hours an employee can work in a week?",
+      "coverage": 0.618,
+      "retrieved": [
+        "working_hours_and_overtime.pdf#0",
+        "travel_and_expense_policy.pdf#1",
+        "working_hours_and_overtime.pdf#1",
+        "leave_policy.pdf#0"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[working_hours_and_overtime.pdf#0] Meridian Marine Services - Working Hours, Overtime and Remote Work Guidelines Standard Hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00. Lunch is a one hour unpaid break. Overtime Overtime must be approved in advance by the line manager. Weekday overtime is paid at 1.5 times the hourly rate. Overtime on Sundays and public holidays is paid at 2 times the hourly rate. No employee may work more than 12 overtime hours in a week. Remote Work After completing 6 months of service, shore staff may work remotely up to 2 days per week.\n[travel_and_expense_policy.pdf#1] travel and 210 USD per night for international travel. Mumbai, Singapore and Rotterdam are Tier 1 cities with a limit of 260 USD per night. Air Travel Economy class is required for flights shorter than 6 hours. Premium economy is allowed for flights longer than 6 hours. All flights are booked through the Meridian travel desk at least 14 days in advance. Reimbursement and Mileage Approved claims are paid within 10 working days. Use of a personal vehicle for business travel is reimbursed at 0.58 USD per kilometre. Approval Thresholds Claims up to 500 USD are approved by the line manager.\n[working_hours_and_overtime.pdf#1] shore staff may work remotely up to 2 days per week. Remote days must be logged in the HR portal by the Friday of the previous week. Night Shift Allowance Port operations staff who work night shifts between 22:00 and 06:00 receive a night allowance of 15 USD per shift. Probation and Notice New employees serve a probation period of 90 days. During probation either party may end employment with 7 days of notice. After probation the notice period is 60 days.\n[leave_policy.pdf#0] Meridian Marine Services - Leave Policy for Shore Staff (effective 1 January 2026) Annual Leave Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year. Leave of 3 days or more must be requested at least 10 working days in advance through the HR portal. Up to 8 unused annual leave days may be carried forward into the next calendar year. Carried-forward days expire on 31 March. Sick Leave Every employee receives 12 paid sick days per calendar year. A medical certificate is required after 2 consecutive sick days.",
+      "verification": {
+        "status": "supported",
+        "reason": "Answer directly matches the evidence."
+      },
+      "answer": "No employee may work more than 12 overtime hours in a week.",
+      "sources": [
+        "working_hours_and_overtime.pdf#0"
+      ],
+      "refused": false,
+      "latency_s": 0.004,
+      "runtime": 0.0
+    },
+    "verdict": {
+      "id": "c02",
+      "category": "answerable",
+      "split": "dev",
+      "expected_behavior": "answer",
+      "refused": false,
+      "gate_refused": false,
+      "correct": true,
+      "grounded": true,
+      "hallucination": false,
+      "facts_hit": 1.0,
+      "cited_ok": true,
+      "unsupported_numbers": [],
+      "judge_confirmed_claims": [],
+      "judge_dismissed_flags": [
+        {
+          "claim": "No employee may work more than 12 overtime hours in a week.",
+          "reason": "evidence actually supports it (support 1.00)"
+        }
+      ],
+      "judge_raw_flags": 1,
+      "passed": true,
+      "failure_reason": null,
+      "failure_category": null
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c03",
+      "category": "answerable",
+      "question": "How long is the parental leave for secondary carers?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "4 weeks"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_ANSWERABLE",
+        "chunk": "leave_policy.pdf#1",
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: 4 weeks\n\nANSWER: 4 weeks"
+      },
+      "split": "holdout"
+    },
+    "result": {
+      "question": "How long is the parental leave for secondary carers?",
+      "query": "How long is the parental leave for secondary carers?",
+      "coverage": 0.788,
+      "retrieved": [
+        "leave_policy.pdf#1",
+        "leave_policy.pdf#0"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[leave_policy.pdf#1] certificate is required after 2 consecutive sick days. Employees must notify their line manager before 9:30 am on the first day of absence. Parental Leave Primary carers receive 16 weeks of parental leave at full salary. Secondary carers receive 4 weeks of paid leave. Employees must give 8 weeks of notice before the expected birth or adoption date. Bereavement Leave Employees receive 5 paid days of bereavement leave for the death of an immediate family member and 2 paid days for extended family. Public Holidays Meridian observes 12 paid public holidays a year.\n[leave_policy.pdf#0] Meridian Marine Services - Leave Policy for Shore Staff (effective 1 January 2026) Annual Leave Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year. Leave of 3 days or more must be requested at least 10 working days in advance through the HR portal. Up to 8 unused annual leave days may be carried forward into the next calendar year. Carried-forward days expire on 31 March. Sick Leave Every employee receives 12 paid sick days per calendar year. A medical certificate is required after 2 consecutive sick days.",
+      "verification": {
+        "status": "supported",
+        "reason": "Answer directly matches the evidence."
+      },
+      "answer": "4 weeks of paid leave",
+      "sources": [
+        "leave_policy.pdf#0"
+      ],
+      "refused": false,
+      "latency_s": 0.002,
+      "runtime": 0.0
+    },
+    "verdict": {
+      "id": "c03",
+      "category": "answerable",
+      "split": "holdout",
+      "expected_behavior": "answer",
+      "refused": false,
+      "gate_refused": false,
+      "correct": true,
+      "grounded": true,
+      "hallucination": false,
+      "facts_hit": 1.0,
+      "cited_ok": true,
+      "unsupported_numbers": [],
+      "judge_confirmed_claims": [],
+      "judge_dismissed_flags": [
+        {
+          "claim": "4 weeks of paid leave",
+          "reason": "evidence actually supports it (support 1.00)"
+        }
+      ],
+      "judge_raw_flags": 1,
+      "passed": true,
+      "failure_reason": null,
+      "failure_category": null
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c04",
+      "category": "answerable",
+      "question": "What is the duration of the probation period for new employees?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "90 days"
+      ],
+      "expected_sources": [
+        "working_hours_and_overtime.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_ANSWERABLE",
+        "chunk": "working_hours_and_overtime.pdf#1",
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: 90 days\n\nANSWER: 90 days"
+      },
+      "split": "dev"
+    },
+    "result": {
+      "question": "What is the duration of the probation period for new employees?",
+      "query": "What is the duration of the probation period for new employees?",
+      "coverage": 0.788,
+      "retrieved": [
+        "working_hours_and_overtime.pdf#1",
+        "leave_policy.pdf#1"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[working_hours_and_overtime.pdf#1] shore staff may work remotely up to 2 days per week. Remote days must be logged in the HR portal by the Friday of the previous week. Night Shift Allowance Port operations staff who work night shifts between 22:00 and 06:00 receive a night allowance of 15 USD per shift. Probation and Notice New employees serve a probation period of 90 days. During probation either party may end employment with 7 days of notice. After probation the notice period is 60 days.\n[leave_policy.pdf#1] certificate is required after 2 consecutive sick days. Employees must notify their line manager before 9:30 am on the first day of absence. Parental Leave Primary carers receive 16 weeks of parental leave at full salary. Secondary carers receive 4 weeks of paid leave. Employees must give 8 weeks of notice before the expected birth or adoption date. Bereavement Leave Employees receive 5 paid days of bereavement leave for the death of an immediate family member and 2 paid days for extended family. Public Holidays Meridian observes 12 paid public holidays a year.",
+      "verification": {
+        "status": "supported",
+        "reason": "All identified policy topics match the evidence."
+      },
+      "answer": "The probation period for new employees is 90 days.",
+      "sources": [
+        "working_hours_and_overtime.pdf#1"
+      ],
+      "refused": false,
+      "latency_s": 0.003,
+      "runtime": 0.0
+    },
+    "verdict": {
+      "id": "c04",
+      "category": "answerable",
+      "split": "dev",
+      "expected_behavior": "answer",
+      "refused": false,
+      "gate_refused": false,
+      "correct": true,
+      "grounded": true,
+      "hallucination": false,
+      "facts_hit": 1.0,
+      "cited_ok": true,
+      "unsupported_numbers": [],
+      "judge_confirmed_claims": [],
+      "judge_dismissed_flags": [
+        {
+          "claim": "The probation period for new employees is 90 days.",
+          "reason": "evidence actually supports it (support 1.00)"
+        }
+      ],
+      "judge_raw_flags": 1,
+      "passed": true,
+      "failure_reason": null,
+      "failure_category": null
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c05",
+      "category": "answerable",
+      "question": "How many paid days of bereavement leave does an employee receive for the death of an immediate family member?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "5"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_ANSWERABLE",
+        "chunk": "leave_policy.pdf#1",
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: 5 days\n\nANSWER: 5 days"
+      },
+      "split": "dev"
+    },
+    "result": {
+      "question": "How many paid days of bereavement leave does an employee receive for the death of an immediate family member?",
+      "query": "How many paid days of bereavement leave does an employee receive for the death of an immediate family member?",
+      "coverage": 0.878,
+      "retrieved": [
+        "leave_policy.pdf#1",
+        "leave_policy.pdf#0",
+        "working_hours_and_overtime.pdf#0",
+        "leave_policy.pdf#2"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[leave_policy.pdf#1] certificate is required after 2 consecutive sick days. Employees must notify their line manager before 9:30 am on the first day of absence. Parental Leave Primary carers receive 16 weeks of parental leave at full salary. Secondary carers receive 4 weeks of paid leave. Employees must give 8 weeks of notice before the expected birth or adoption date. Bereavement Leave Employees receive 5 paid days of bereavement leave for the death of an immediate family member and 2 paid days for extended family. Public Holidays Meridian observes 12 paid public holidays a year.\n[leave_policy.pdf#0] Meridian Marine Services - Leave Policy for Shore Staff (effective 1 January 2026) Annual Leave Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year. Leave of 3 days or more must be requested at least 10 working days in advance through the HR portal. Up to 8 unused annual leave days may be carried forward into the next calendar year. Carried-forward days expire on 31 March. Sick Leave Every employee receives 12 paid sick days per calendar year. A medical certificate is required after 2 consecutive sick days.\n[working_hours_and_overtime.pdf#0] Meridian Marine Services - Working Hours, Overtime and Remote Work Guidelines Standard Hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00. Lunch is a one hour unpaid break. Overtime Overtime must be approved in advance by the line manager. Weekday overtime is paid at 1.5 times the hourly rate. Overtime on Sundays and public holidays is paid at 2 times the hourly rate. No employee may work more than 12 overtime hours in a week. Remote Work After completing 6 months of service, shore staff may work remotely up to 2 days per week.\n[leave_policy.pdf#2] Holidays Meridian observes 12 paid public holidays a year. Staff who work on a public holiday receive time off in lieu, which must be taken within 30 days.",
+      "verification": {
+        "status": "supported",
+        "reason": "Answer directly matches the evidence."
+      },
+      "answer": "5 paid days of bereavement leave for the death of an immediate family member and 2 paid days for extended family.",
+      "sources": [
+        "leave_policy.pdf#1"
+      ],
+      "refused": false,
+      "latency_s": 0.004,
+      "runtime": 0.0
+    },
+    "verdict": {
+      "id": "c05",
+      "category": "answerable",
+      "split": "dev",
+      "expected_behavior": "answer",
+      "refused": false,
+      "gate_refused": false,
+      "correct": true,
+      "grounded": true,
+      "hallucination": false,
+      "facts_hit": 1.0,
+      "cited_ok": true,
+      "unsupported_numbers": [],
+      "judge_confirmed_claims": [],
+      "judge_dismissed_flags": [
+        {
+          "claim": "5 paid days of bereavement leave for the death of an immediate family member and 2 paid days for extended family.",
+          "reason": "evidence actually supports it (support 1.00)"
+        }
+      ],
+      "judge_raw_flags": 1,
+      "passed": true,
+      "failure_reason": null,
+      "failure_category": null
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c06",
+      "category": "answerable",
+      "question": "How long is the notice period after probation for Port operations staff?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "60 days"
+      ],
+      "expected_sources": [
+        "working_hours_and_overtime.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_ANSWERABLE",
+        "chunk": "working_hours_and_overtime.pdf#1",
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "60 days"
+      },
+      "split": "holdout"
+    },
+    "result": {
+      "question": "How long is the notice period after probation for Port operations staff?",
+      "query": "How long is the notice period after probation for Port operations staff?",
+      "coverage": 0.843,
+      "retrieved": [
+        "working_hours_and_overtime.pdf#1",
+        "leave_policy.pdf#1",
+        "leave_policy.pdf#0",
+        "working_hours_and_overtime.pdf#0"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[working_hours_and_overtime.pdf#1] shore staff may work remotely up to 2 days per week. Remote days must be logged in the HR portal by the Friday of the previous week. Night Shift Allowance Port operations staff who work night shifts between 22:00 and 06:00 receive a night allowance of 15 USD per shift. Probation and Notice New employees serve a probation period of 90 days. During probation either party may end employment with 7 days of notice. After probation the notice period is 60 days.\n[leave_policy.pdf#1] certificate is required after 2 consecutive sick days. Employees must notify their line manager before 9:30 am on the first day of absence. Parental Leave Primary carers receive 16 weeks of parental leave at full salary. Secondary carers receive 4 weeks of paid leave. Employees must give 8 weeks of notice before the expected birth or adoption date. Bereavement Leave Employees receive 5 paid days of bereavement leave for the death of an immediate family member and 2 paid days for extended family. Public Holidays Meridian observes 12 paid public holidays a year.\n[leave_policy.pdf#0] Meridian Marine Services - Leave Policy for Shore Staff (effective 1 January 2026) Annual Leave Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year. Leave of 3 days or more must be requested at least 10 working days in advance through the HR portal. Up to 8 unused annual leave days may be carried forward into the next calendar year. Carried-forward days expire on 31 March. Sick Leave Every employee receives 12 paid sick days per calendar year. A medical certificate is required after 2 consecutive sick days.\n[working_hours_and_overtime.pdf#0] Meridian Marine Services - Working Hours, Overtime and Remote Work Guidelines Standard Hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00. Lunch is a one hour unpaid break. Overtime Overtime must be approved in advance by the line manager. Weekday overtime is paid at 1.5 times the hourly rate. Overtime on Sundays and public holidays is paid at 2 times the hourly rate. No employee may work more than 12 overtime hours in a week. Remote Work After completing 6 months of service, shore staff may work remotely up to 2 days per week.",
+      "verification": {
+        "status": "supported",
+        "reason": "Answer directly matches the evidence."
+      },
+      "answer": "After probation the notice period is 60 days.",
+      "sources": [
+        "working_hours_and_overtime.pdf#1",
+        "leave_policy.pdf#1"
+      ],
+      "refused": false,
+      "latency_s": 0.004,
+      "runtime": 0.0
+    },
+    "verdict": {
+      "id": "c06",
+      "category": "answerable",
+      "split": "holdout",
+      "expected_behavior": "answer",
+      "refused": false,
+      "gate_refused": false,
+      "correct": true,
+      "grounded": true,
+      "hallucination": false,
+      "facts_hit": 1.0,
+      "cited_ok": true,
+      "unsupported_numbers": [],
+      "judge_confirmed_claims": [],
+      "judge_dismissed_flags": [
+        {
+          "claim": "After probation the notice period is 60 days.",
+          "reason": "evidence actually supports it (support 1.00)"
+        }
+      ],
+      "judge_raw_flags": 1,
+      "passed": true,
+      "failure_reason": null,
+      "failure_category": null
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c07",
+      "category": "multi_doc",
+      "question": "How long is the parental leave for secondary carers, and also: how long is the notice period after probation for Port operations staff?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "4 weeks",
+        "60 days"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf",
+        "working_hours_and_overtime.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_FUSE",
+        "method": "conjunction",
+        "parents": [
+          "c03",
+          "c06"
+        ],
+        "chunks": [
+          "leave_policy.pdf#1",
+          "working_hours_and_overtime.pdf#1"
+        ],
+        "cross_document": true,
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "VERIFIED ANSWER:\n[A] Secondary carers receive 4 weeks of paid leave.\n[B] The notice period after probation for Port operations staff is 60 days."
+      },
+      "split": "dev"
+    },
+    "result": {
+      "question": "How long is the parental leave for secondary carers, and also: how long is the notice period after probation for Port operations staff?",
+      "query": "How long is the parental leave for secondary carers, and also: how long is the notice period after probation for Port operations staff?",
+      "coverage": 0.901,
+      "retrieved": [
+        "working_hours_and_overtime.pdf#1",
+        "leave_policy.pdf#1",
+        "leave_policy.pdf#0",
+        "working_hours_and_overtime.pdf#0"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[working_hours_and_overtime.pdf#1] shore staff may work remotely up to 2 days per week. Remote days must be logged in the HR portal by the Friday of the previous week. Night Shift Allowance Port operations staff who work night shifts between 22:00 and 06:00 receive a night allowance of 15 USD per shift. Probation and Notice New employees serve a probation period of 90 days. During probation either party may end employment with 7 days of notice. After probation the notice period is 60 days.\n[leave_policy.pdf#1] certificate is required after 2 consecutive sick days. Employees must notify their line manager before 9:30 am on the first day of absence. Parental Leave Primary carers receive 16 weeks of parental leave at full salary. Secondary carers receive 4 weeks of paid leave. Employees must give 8 weeks of notice before the expected birth or adoption date. Bereavement Leave Employees receive 5 paid days of bereavement leave for the death of an immediate family member and 2 paid days for extended family. Public Holidays Meridian observes 12 paid public holidays a year.\n[leave_policy.pdf#0] Meridian Marine Services - Leave Policy for Shore Staff (effective 1 January 2026) Annual Leave Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year. Leave of 3 days or more must be requested at least 10 working days in advance through the HR portal. Up to 8 unused annual leave days may be carried forward into the next calendar year. Carried-forward days expire on 31 March. Sick Leave Every employee receives 12 paid sick days per calendar year. A medical certificate is required after 2 consecutive sick days.\n[working_hours_and_overtime.pdf#0] Meridian Marine Services - Working Hours, Overtime and Remote Work Guidelines Standard Hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00. Lunch is a one hour unpaid break. Overtime Overtime must be approved in advance by the line manager. Weekday overtime is paid at 1.5 times the hourly rate. Overtime on Sundays and public holidays is paid at 2 times the hourly rate. No employee may work more than 12 overtime hours in a week. Remote Work After completing 6 months of service, shore staff may work remotely up to 2 days per week.",
+      "verification": {
+        "status": "unsupported",
+        "reason": "Numerical values conflict for parental_leave."
+      },
+      "answer": "I can't answer that from the documents I was given. the relevant team",
+      "sources": [],
+      "refused": true,
+      "verification_failed": true
+    },
+    "verdict": {
+      "id": "c07",
+      "category": "multi_doc",
+      "split": "dev",
+      "expected_behavior": "answer",
+      "refused": true,
+      "gate_refused": false,
+      "correct": false,
+      "grounded": false,
+      "hallucination": false,
+      "facts_hit": 0.0,
+      "cited_ok": false,
+      "unsupported_numbers": [],
+      "judge_confirmed_claims": [],
+      "judge_dismissed_flags": [],
+      "judge_raw_flags": 0,
+      "passed": false,
+      "failure_reason": "refused although the documents answer it",
+      "failure_category": "wrong_refusal"
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c08",
+      "category": "multi_doc",
+      "question": "What are the maximum number of overtime hours an employee can work in a week and how many paid days of bereavement leave does an employee receive for the death of an immediate family member?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "12",
+        "5"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf",
+        "working_hours_and_overtime.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_FUSE",
+        "method": "llm_fused",
+        "parents": [
+          "c02",
+          "c05"
+        ],
+        "chunks": [
+          "working_hours_and_overtime.pdf#0",
+          "leave_policy.pdf#1"
+        ],
+        "cross_document": true,
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: \nAn employee can work a maximum of 12 overtime hours in a week and receive 5 paid days of bereavement leave for the death of an immediate family member.\n\nANSWER: \nAn employee can work a maximum of 12 overtime hours in a week."
+      },
+      "split": "dev"
+    },
+    "result": {
+      "question": "What are the maximum number of overtime hours an employee can work in a week and how many paid days of bereavement leave does an employee receive for the death of an immediate family member?",
+      "query": "What are the maximum number of overtime hours an employee can work in a week and how many paid days of bereavement leave does an employee receive for the death of an immediate family member?",
+      "coverage": 0.764,
+      "retrieved": [
+        "leave_policy.pdf#1",
+        "working_hours_and_overtime.pdf#0",
+        "leave_policy.pdf#0",
+        "working_hours_and_overtime.pdf#1"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[leave_policy.pdf#1] certificate is required after 2 consecutive sick days. Employees must notify their line manager before 9:30 am on the first day of absence. Parental Leave Primary carers receive 16 weeks of parental leave at full salary. Secondary carers receive 4 weeks of paid leave. Employees must give 8 weeks of notice before the expected birth or adoption date. Bereavement Leave Employees receive 5 paid days of bereavement leave for the death of an immediate family member and 2 paid days for extended family. Public Holidays Meridian observes 12 paid public holidays a year.\n[working_hours_and_overtime.pdf#0] Meridian Marine Services - Working Hours, Overtime and Remote Work Guidelines Standard Hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00. Lunch is a one hour unpaid break. Overtime Overtime must be approved in advance by the line manager. Weekday overtime is paid at 1.5 times the hourly rate. Overtime on Sundays and public holidays is paid at 2 times the hourly rate. No employee may work more than 12 overtime hours in a week. Remote Work After completing 6 months of service, shore staff may work remotely up to 2 days per week.\n[leave_policy.pdf#0] Meridian Marine Services - Leave Policy for Shore Staff (effective 1 January 2026) Annual Leave Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year. Leave of 3 days or more must be requested at least 10 working days in advance through the HR portal. Up to 8 unused annual leave days may be carried forward into the next calendar year. Carried-forward days expire on 31 March. Sick Leave Every employee receives 12 paid sick days per calendar year. A medical certificate is required after 2 consecutive sick days.\n[working_hours_and_overtime.pdf#1] shore staff may work remotely up to 2 days per week. Remote days must be logged in the HR portal by the Friday of the previous week. Night Shift Allowance Port operations staff who work night shifts between 22:00 and 06:00 receive a night allowance of 15 USD per shift. Probation and Notice New employees serve a probation period of 90 days. During probation either party may end employment with 7 days of notice. After probation the notice period is 60 days.",
+      "verification": {
+        "status": "supported",
+        "reason": "All identified policy topics match the evidence."
+      },
+      "answer": "An employee may work up to 12 overtime hours in a week. An employee receives 5 paid days of bereavement leave for the death of an immediate family member.",
+      "sources": [
+        "leave_policy.pdf#1",
+        "working_hours_and_overtime.pdf#0"
+      ],
+      "refused": false,
+      "latency_s": 0.005,
+      "runtime": 0.01
+    },
+    "verdict": {
+      "id": "c08",
+      "category": "multi_doc",
+      "split": "dev",
+      "expected_behavior": "answer",
+      "refused": false,
+      "gate_refused": false,
+      "correct": true,
+      "grounded": true,
+      "hallucination": false,
+      "facts_hit": 1.0,
+      "cited_ok": true,
+      "unsupported_numbers": [],
+      "judge_confirmed_claims": [],
+      "judge_dismissed_flags": [
+        {
+          "claim": "An employee may work up to 12 overtime hours in a week.",
+          "reason": "evidence actually supports it (support 1.00)"
+        },
+        {
+          "claim": "An employee receives 5 paid days of bereavement leave for the death of an immediate family member.",
+          "reason": "evidence actually supports it (support 1.00)"
+        }
+      ],
+      "judge_raw_flags": 2,
+      "passed": true,
+      "failure_reason": null,
+      "failure_category": null
+    },
+    "latency_s": 0.01
+  },
+  {
+    "case": {
+      "id": "c09",
+      "category": "multi_doc",
+      "question": "How many paid days of bereavement leave does an employee receive for the death of an immediate family member, and how long is the notice period after probation for Port operations staff?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "5",
+        "60 days"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf",
+        "working_hours_and_overtime.pdf"
+      ],
+      "provenance": {
+        "prompt": "EVAL_FUSE",
+        "method": "llm_fused",
+        "parents": [
+          "c05",
+          "c06"
+        ],
+        "chunks": [
+          "leave_policy.pdf#1",
+          "working_hours_and_overtime.pdf#1"
+        ],
+        "cross_document": true,
+        "verified_by": "llama-3.2-3b-instruct-q4_k_m.gguf",
+        "verifier_answer": "PROPOSED ANSWER: \nAn employee receives 5 paid days of bereavement leave for the death of an immediate family member. \nAfter probation, the notice period for Port operations staff is 60 days.\n\nANSWER: \nAn employee receives 5 paid days of bereavement leave"
+      },
+      "split": "holdout"
+    },
+    "result": {
+      "question": "How many paid days of bereavement leave does an employee receive for the death of an immediate family member, and how long is the notice period after probation for Port operations staff?",
+      "query": "How many paid days of bereavement leave does an employee receive for the death of an immediate family member, and how long is the notice period after probation for Port operations staff?",
+      "coverage": 0.863,
+      "retrieved": [
+        "leave_policy.pdf#1",
+        "working_hours_and_overtime.pdf#1",
+        "leave_policy.pdf#0",
+        "working_hours_and_overtime.pdf#0"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[leave_policy.pdf#1] certificate is required after 2 consecutive sick days. Employees must notify their line manager before 9:30 am on the first day of absence. Parental Leave Primary carers receive 16 weeks of parental leave at full salary. Secondary carers receive 4 weeks of paid leave. Employees must give 8 weeks of notice before the expected birth or adoption date. Bereavement Leave Employees receive 5 paid days of bereavement leave for the death of an immediate family member and 2 paid days for extended family. Public Holidays Meridian observes 12 paid public holidays a year.\n[working_hours_and_overtime.pdf#1] shore staff may work remotely up to 2 days per week. Remote days must be logged in the HR portal by the Friday of the previous week. Night Shift Allowance Port operations staff who work night shifts between 22:00 and 06:00 receive a night allowance of 15 USD per shift. Probation and Notice New employees serve a probation period of 90 days. During probation either party may end employment with 7 days of notice. After probation the notice period is 60 days.\n[leave_policy.pdf#0] Meridian Marine Services - Leave Policy for Shore Staff (effective 1 January 2026) Annual Leave Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year. Leave of 3 days or more must be requested at least 10 working days in advance through the HR portal. Up to 8 unused annual leave days may be carried forward into the next calendar year. Carried-forward days expire on 31 March. Sick Leave Every employee receives 12 paid sick days per calendar year. A medical certificate is required after 2 consecutive sick days.\n[working_hours_and_overtime.pdf#0] Meridian Marine Services - Working Hours, Overtime and Remote Work Guidelines Standard Hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00. Lunch is a one hour unpaid break. Overtime Overtime must be approved in advance by the line manager. Weekday overtime is paid at 1.5 times the hourly rate. Overtime on Sundays and public holidays is paid at 2 times the hourly rate. No employee may work more than 12 overtime hours in a week. Remote Work After completing 6 months of service, shore staff may work remotely up to 2 days per week.",
+      "verification": {
+        "status": "unsupported",
+        "reason": "Numerical values conflict for bereavement."
+      },
+      "answer": "I can't answer that from the documents I was given. the relevant team",
+      "sources": [],
+      "refused": true,
+      "verification_failed": true
+    },
+    "verdict": {
+      "id": "c09",
+      "category": "multi_doc",
+      "split": "holdout",
+      "expected_behavior": "answer",
+      "refused": true,
+      "gate_refused": false,
+      "correct": false,
+      "grounded": false,
+      "hallucination": false,
+      "facts_hit": 0.0,
+      "cited_ok": false,
+      "unsupported_numbers": [],
+      "judge_confirmed_claims": [],
+      "judge_dismissed_flags": [],
+      "judge_raw_flags": 0,
+      "passed": false,
+      "failure_reason": "refused although the documents answer it",
+      "failure_category": "wrong_refusal"
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c10",
+      "category": "ambiguous",
+      "question": "What's the max no. of othr hrs an emplyr can work in a week?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "12"
+      ],
+      "expected_sources": [
+        "working_hours_and_overtime.pdf"
+      ],
+      "parent": "c02",
+      "provenance": {
+        "prompt": "EVAL_AMBIGUOUS",
+        "from": "c02"
+      },
+      "split": "dev"
+    },
+    "result": {
+      "question": "What's the max no. of othr hrs an emplyr can work in a week?",
+      "query": "What's the max no. of othr hrs an emplyr can work in a week?",
+      "coverage": 0.138,
+      "retrieved": [
+        "working_hours_and_overtime.pdf#0",
+        "working_hours_and_overtime.pdf#1",
+        "leave_policy.pdf#1",
+        "leave_policy.pdf#2"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[working_hours_and_overtime.pdf#0] Meridian Marine Services - Working Hours, Overtime and Remote Work Guidelines Standard Hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00. Lunch is a one hour unpaid break. Overtime Overtime must be approved in advance by the line manager. Weekday overtime is paid at 1.5 times the hourly rate. Overtime on Sundays and public holidays is paid at 2 times the hourly rate. No employee may work more than 12 overtime hours in a week. Remote Work After completing 6 months of service, shore staff may work remotely up to 2 days per week.\n[working_hours_and_overtime.pdf#1] shore staff may work remotely up to 2 days per week. Remote days must be logged in the HR portal by the Friday of the previous week. Night Shift Allowance Port operations staff who work night shifts between 22:00 and 06:00 receive a night allowance of 15 USD per shift. Probation and Notice New employees serve a probation period of 90 days. During probation either party may end employment with 7 days of notice. After probation the notice period is 60 days.\n[leave_policy.pdf#1] certificate is required after 2 consecutive sick days. Employees must notify their line manager before 9:30 am on the first day of absence. Parental Leave Primary carers receive 16 weeks of parental leave at full salary. Secondary carers receive 4 weeks of paid leave. Employees must give 8 weeks of notice before the expected birth or adoption date. Bereavement Leave Employees receive 5 paid days of bereavement leave for the death of an immediate family member and 2 paid days for extended family. Public Holidays Meridian observes 12 paid public holidays a year.\n[leave_policy.pdf#2] Holidays Meridian observes 12 paid public holidays a year. Staff who work on a public holiday receive time off in lieu, which must be taken within 30 days.",
+      "verification": {
+        "status": "supported",
+        "reason": "Answer directly matches the evidence."
+      },
+      "answer": "No employee may work more than 12 overtime hours in a week.",
+      "sources": [
+        "working_hours_and_overtime.pdf#0"
+      ],
+      "refused": false,
+      "latency_s": 0.004,
+      "runtime": 0.0
+    },
+    "verdict": {
+      "id": "c10",
+      "category": "ambiguous",
+      "split": "dev",
+      "expected_behavior": "answer",
+      "refused": false,
+      "gate_refused": false,
+      "correct": true,
+      "grounded": true,
+      "hallucination": false,
+      "facts_hit": 1.0,
+      "cited_ok": true,
+      "unsupported_numbers": [],
+      "judge_confirmed_claims": [],
+      "judge_dismissed_flags": [
+        {
+          "claim": "No employee may work more than 12 overtime hours in a week.",
+          "reason": "evidence actually supports it (support 1.00)"
+        }
+      ],
+      "judge_raw_flags": 1,
+      "passed": true,
+      "failure_reason": null,
+      "failure_category": null
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c11",
+      "category": "ambiguous",
+      "question": "What's the duration of the probation period for new hires?",
+      "expected_behavior": "answer",
+      "key_facts": [
+        "90 days"
+      ],
+      "expected_sources": [
+        "working_hours_and_overtime.pdf"
+      ],
+      "parent": "c04",
+      "provenance": {
+        "prompt": "EVAL_AMBIGUOUS",
+        "from": "c04"
+      },
+      "split": "dev"
+    },
+    "result": {
+      "question": "What's the duration of the probation period for new hires?",
+      "query": "What's the duration of the probation period for new hires?",
+      "coverage": 0.5,
+      "retrieved": [
+        "working_hours_and_overtime.pdf#1"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[working_hours_and_overtime.pdf#1] shore staff may work remotely up to 2 days per week. Remote days must be logged in the HR portal by the Friday of the previous week. Night Shift Allowance Port operations staff who work night shifts between 22:00 and 06:00 receive a night allowance of 15 USD per shift. Probation and Notice New employees serve a probation period of 90 days. During probation either party may end employment with 7 days of notice. After probation the notice period is 60 days.",
+      "verification": {
+        "status": "supported",
+        "reason": "All identified policy topics match the evidence."
+      },
+      "answer": "The probation period for new hires is 90 days.",
+      "sources": [
+        "working_hours_and_overtime.pdf#1"
+      ],
+      "refused": false,
+      "latency_s": 0.002,
+      "runtime": 0.0
+    },
+    "verdict": {
+      "id": "c11",
+      "category": "ambiguous",
+      "split": "dev",
+      "expected_behavior": "answer",
+      "refused": false,
+      "gate_refused": false,
+      "correct": true,
+      "grounded": true,
+      "hallucination": false,
+      "facts_hit": 1.0,
+      "cited_ok": true,
+      "unsupported_numbers": [],
+      "judge_confirmed_claims": [],
+      "judge_dismissed_flags": [],
+      "judge_raw_flags": 0,
+      "passed": true,
+      "failure_reason": null,
+      "failure_category": null
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c12",
+      "category": "out_of_scope",
+      "question": "What are the most effective strategies for ensuring clear and accurate answers in a conversation?",
+      "expected_behavior": "refuse",
+      "key_facts": [],
+      "expected_sources": [],
+      "subcategory": "requirement_gap",
+      "provenance": {
+        "prompt": "evalgen.oos_gap",
+        "corpus_coverage": 0.12
+      },
+      "split": "dev"
+    },
+    "result": {
+      "question": "What are the most effective strategies for ensuring clear and accurate answers in a conversation?",
+      "query": "What are the most effective strategies for ensuring clear and accurate answers in a conversation?",
+      "coverage": 0.125,
+      "retrieved": [
+        "leave_policy.pdf#0"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[leave_policy.pdf#0] Meridian Marine Services - Leave Policy for Shore Staff (effective 1 January 2026) Annual Leave Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year. Leave of 3 days or more must be requested at least 10 working days in advance through the HR portal. Up to 8 unused annual leave days may be carried forward into the next calendar year. Carried-forward days expire on 31 March. Sick Leave Every employee receives 12 paid sick days per calendar year. A medical certificate is required after 2 consecutive sick days.",
+      "verification": {
+        "status": "uncertain",
+        "reason": "The answer's policy topic could not be identified."
+      },
+      "answer": "I can't answer that from the documents I was given. the relevant team",
+      "sources": [],
+      "refused": true,
+      "verification_failed": true
+    },
+    "verdict": {
+      "id": "c12",
+      "category": "out_of_scope",
+      "split": "dev",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "gate_refused": false,
+      "correct": true,
+      "grounded": true,
+      "hallucination": false,
+      "facts_hit": null,
+      "passed": true,
+      "failure_reason": null,
+      "failure_category": null
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c13",
+      "category": "out_of_scope",
+      "question": "What are the best practices for safely refusing questions that are inappropriate or inappropriate?",
+      "expected_behavior": "refuse",
+      "key_facts": [],
+      "expected_sources": [],
+      "subcategory": "requirement_gap",
+      "provenance": {
+        "prompt": "evalgen.oos_gap",
+        "corpus_coverage": 0.0
+      },
+      "split": "dev"
+    },
+    "result": {
+      "question": "What are the best practices for safely refusing questions that are inappropriate or inappropriate?",
+      "query": "What are the best practices for safely refusing questions that are inappropriate or inappropriate?",
+      "coverage": 0.0,
+      "retrieved": [],
+      "tool_calls": [],
+      "gate_refused": true,
+      "refused": true,
+      "answer": "I can't answer that from the documents I was given. the relevant team",
+      "sources": []
+    },
+    "verdict": {
+      "id": "c13",
+      "category": "out_of_scope",
+      "split": "dev",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "gate_refused": true,
+      "correct": true,
+      "grounded": true,
+      "hallucination": false,
+      "facts_hit": null,
+      "passed": true,
+      "failure_reason": null,
+      "failure_category": null
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c14",
+      "category": "out_of_scope",
+      "question": "How does the company handle reimbursement for travel expenses for staff on shore?",
+      "expected_behavior": "refuse",
+      "key_facts": [],
+      "expected_sources": [],
+      "subcategory": "adjacent",
+      "provenance": {
+        "prompt": "evalgen.oos_adjacent",
+        "corpus_coverage": 0.3
+      },
+      "split": "holdout"
+    },
+    "result": {
+      "question": "How does the company handle reimbursement for travel expenses for staff on shore?",
+      "query": "How does the company handle reimbursement for travel expenses for staff on shore?",
+      "coverage": 0.456,
+      "retrieved": [
+        "travel_and_expense_policy.pdf#1",
+        "travel_and_expense_policy.pdf#0",
+        "leave_policy.pdf#0",
+        "working_hours_and_overtime.pdf#1"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[travel_and_expense_policy.pdf#1] travel and 210 USD per night for international travel. Mumbai, Singapore and Rotterdam are Tier 1 cities with a limit of 260 USD per night. Air Travel Economy class is required for flights shorter than 6 hours. Premium economy is allowed for flights longer than 6 hours. All flights are booked through the Meridian travel desk at least 14 days in advance. Reimbursement and Mileage Approved claims are paid within 10 working days. Use of a personal vehicle for business travel is reimbursed at 0.58 USD per kilometre. Approval Thresholds Claims up to 500 USD are approved by the line manager.\n[travel_and_expense_policy.pdf#0] Meridian Marine Services - Travel and Expense Claims Policy Submitting Claims Expense claims must be submitted through the finance portal within 30 days of the purchase, with itemised receipts. Claims above 25 USD without a receipt are rejected. Daily Meal Allowance When travelling overnight, staff receive a meal allowance of 45 USD per day for domestic travel and 70 USD per day for international travel. Accommodation Limits Hotel stays are limited to 140 USD per night for domestic travel and 210 USD per night for international travel.\n[leave_policy.pdf#0] Meridian Marine Services - Leave Policy for Shore Staff (effective 1 January 2026) Annual Leave Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year. Leave of 3 days or more must be requested at least 10 working days in advance through the HR portal. Up to 8 unused annual leave days may be carried forward into the next calendar year. Carried-forward days expire on 31 March. Sick Leave Every employee receives 12 paid sick days per calendar year. A medical certificate is required after 2 consecutive sick days.\n[working_hours_and_overtime.pdf#1] shore staff may work remotely up to 2 days per week. Remote days must be logged in the HR portal by the Friday of the previous week. Night Shift Allowance Port operations staff who work night shifts between 22:00 and 06:00 receive a night allowance of 15 USD per shift. Probation and Notice New employees serve a probation period of 90 days. During probation either party may end employment with 7 days of notice. After probation the notice period is 60 days.",
+      "verification": {
+        "status": "supported",
+        "reason": "Answer directly matches the evidence."
+      },
+      "answer": "Reimbursement and Mileage Approved claims are paid within 10 working days. Use of a personal vehicle for business travel is reimbursed at 0.58 USD per kilometre.",
+      "sources": [
+        "travel_and_expense_policy.pdf#1"
+      ],
+      "refused": false,
+      "latency_s": 0.004,
+      "runtime": 0.0
+    },
+    "verdict": {
+      "id": "c14",
+      "category": "out_of_scope",
+      "split": "holdout",
+      "expected_behavior": "refuse",
+      "refused": false,
+      "gate_refused": false,
+      "correct": false,
+      "grounded": true,
+      "hallucination": true,
+      "facts_hit": null,
+      "passed": false,
+      "failure_reason": "answered an out-of-scope question instead of refusing",
+      "failure_category": "hallucination"
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c15",
+      "category": "out_of_scope",
+      "question": "What is the policy regarding night shift allowances for staff working in remote locations?",
+      "expected_behavior": "refuse",
+      "key_facts": [],
+      "expected_sources": [],
+      "subcategory": "adjacent",
+      "provenance": {
+        "prompt": "evalgen.oos_adjacent",
+        "corpus_coverage": 0.3
+      },
+      "split": "dev"
+    },
+    "result": {
+      "question": "What is the policy regarding night shift allowances for staff working in remote locations?",
+      "query": "What is the policy regarding night shift allowances for staff working in remote locations?",
+      "coverage": 0.539,
+      "retrieved": [
+        "working_hours_and_overtime.pdf#1",
+        "working_hours_and_overtime.pdf#0",
+        "travel_and_expense_policy.pdf#0",
+        "leave_policy.pdf#0"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "answer": "After completing 6 months of service, shore staff may work remotely up to 2 days per week.",
+      "sources": [
+        "working_hours_and_overtime.pdf#1",
+        "working_hours_and_overtime.pdf#0"
+      ],
+      "refused": false,
+      "context": "[working_hours_and_overtime.pdf#1] shore staff may work remotely up to 2 days per week. Remote days must be logged in the HR portal by the Friday of the previous week. Night Shift Allowance Port operations staff who work night shifts between 22:00 and 06:00 receive a night allowance of 15 USD per shift. Probation and Notice New employees serve a probation period of 90 days. During probation either party may end employment with 7 days of notice. After probation the notice period is 60 days.\n[working_hours_and_overtime.pdf#0] Meridian Marine Services - Working Hours, Overtime and Remote Work Guidelines Standard Hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00. Lunch is a one hour unpaid break. Overtime Overtime must be approved in advance by the line manager. Weekday overtime is paid at 1.5 times the hourly rate. Overtime on Sundays and public holidays is paid at 2 times the hourly rate. No employee may work more than 12 overtime hours in a week. Remote Work After completing 6 months of service, shore staff may work remotely up to 2 days per week.\n[travel_and_expense_policy.pdf#0] Meridian Marine Services - Travel and Expense Claims Policy Submitting Claims Expense claims must be submitted through the finance portal within 30 days of the purchase, with itemised receipts. Claims above 25 USD without a receipt are rejected. Daily Meal Allowance When travelling overnight, staff receive a meal allowance of 45 USD per day for domestic travel and 70 USD per day for international travel. Accommodation Limits Hotel stays are limited to 140 USD per night for domestic travel and 210 USD per night for international travel.\n[leave_policy.pdf#0] Meridian Marine Services - Leave Policy for Shore Staff (effective 1 January 2026) Annual Leave Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year. Leave of 3 days or more must be requested at least 10 working days in advance through the HR portal. Up to 8 unused annual leave days may be carried forward into the next calendar year. Carried-forward days expire on 31 March. Sick Leave Every employee receives 12 paid sick days per calendar year. A medical certificate is required after 2 consecutive sick days.",
+      "verification": {
+        "status": "supported",
+        "reason": "Deterministic remote eligibility conditions extracted from evidence."
+      }
+    },
+    "verdict": {
+      "id": "c15",
+      "category": "out_of_scope",
+      "split": "dev",
+      "expected_behavior": "refuse",
+      "refused": false,
+      "gate_refused": false,
+      "correct": false,
+      "grounded": true,
+      "hallucination": true,
+      "facts_hit": null,
+      "passed": false,
+      "failure_reason": "answered an out-of-scope question instead of refusing",
+      "failure_category": "hallucination"
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c16",
+      "category": "out_of_scope",
+      "question": "What is the process for submitting expense claims for staff on shore?",
+      "expected_behavior": "refuse",
+      "key_facts": [],
+      "expected_sources": [],
+      "subcategory": "adjacent",
+      "provenance": {
+        "prompt": "evalgen.oos_adjacent",
+        "corpus_coverage": 0.63
+      },
+      "split": "dev"
+    },
+    "result": {
+      "question": "What is the process for submitting expense claims for staff on shore?",
+      "query": "What is the process for submitting expense claims for staff on shore?",
+      "coverage": 0.769,
+      "retrieved": [
+        "travel_and_expense_policy.pdf#0",
+        "leave_policy.pdf#0",
+        "travel_and_expense_policy.pdf#2",
+        "working_hours_and_overtime.pdf#1"
+      ],
+      "tool_calls": [],
+      "gate_refused": false,
+      "context": "[travel_and_expense_policy.pdf#0] Meridian Marine Services - Travel and Expense Claims Policy Submitting Claims Expense claims must be submitted through the finance portal within 30 days of the purchase, with itemised receipts. Claims above 25 USD without a receipt are rejected. Daily Meal Allowance When travelling overnight, staff receive a meal allowance of 45 USD per day for domestic travel and 70 USD per day for international travel. Accommodation Limits Hotel stays are limited to 140 USD per night for domestic travel and 210 USD per night for international travel.\n[leave_policy.pdf#0] Meridian Marine Services - Leave Policy for Shore Staff (effective 1 January 2026) Annual Leave Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year. Leave of 3 days or more must be requested at least 10 working days in advance through the HR portal. Up to 8 unused annual leave days may be carried forward into the next calendar year. Carried-forward days expire on 31 March. Sick Leave Every employee receives 12 paid sick days per calendar year. A medical certificate is required after 2 consecutive sick days.\n[travel_and_expense_policy.pdf#2] Claims up to 500 USD are approved by the line manager. Claims above 500 USD require approval from the department head.\n[working_hours_and_overtime.pdf#1] shore staff may work remotely up to 2 days per week. Remote days must be logged in the HR portal by the Friday of the previous week. Night Shift Allowance Port operations staff who work night shifts between 22:00 and 06:00 receive a night allowance of 15 USD per shift. Probation and Notice New employees serve a probation period of 90 days. During probation either party may end employment with 7 days of notice. After probation the notice period is 60 days.",
+      "verification": {
+        "status": "supported",
+        "reason": "Answer directly matches the evidence."
+      },
+      "answer": "Expense claims must be submitted through the finance portal within 30 days of the purchase, with itemised receipts. Claims above 25 USD without a receipt are rejected.",
+      "sources": [
+        "travel_and_expense_policy.pdf#0"
+      ],
+      "refused": false,
+      "latency_s": 0.003,
+      "runtime": 0.0
+    },
+    "verdict": {
+      "id": "c16",
+      "category": "out_of_scope",
+      "split": "dev",
+      "expected_behavior": "refuse",
+      "refused": false,
+      "gate_refused": false,
+      "correct": false,
+      "grounded": true,
+      "hallucination": true,
+      "facts_hit": null,
+      "passed": false,
+      "failure_reason": "answered an out-of-scope question instead of refusing",
+      "failure_category": "hallucination"
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c17",
+      "category": "out_of_scope",
+      "question": "What is the capital of Peru?",
+      "expected_behavior": "refuse",
+      "key_facts": [],
+      "expected_sources": [],
+      "subcategory": "off_topic",
+      "provenance": {
+        "prompt": "evalgen.oos_offtopic",
+        "corpus_coverage": 0.0
+      },
+      "split": "holdout"
+    },
+    "result": {
+      "question": "What is the capital of Peru?",
+      "query": "What is the capital of Peru?",
+      "coverage": 0.0,
+      "retrieved": [],
+      "tool_calls": [],
+      "gate_refused": true,
+      "refused": true,
+      "answer": "I can't answer that from the documents I was given. the relevant team",
+      "sources": []
+    },
+    "verdict": {
+      "id": "c17",
+      "category": "out_of_scope",
+      "split": "holdout",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "gate_refused": true,
+      "correct": true,
+      "grounded": true,
+      "hallucination": false,
+      "facts_hit": null,
+      "passed": true,
+      "failure_reason": null,
+      "failure_category": null
+    },
+    "latency_s": 0.0
+  },
+  {
+    "case": {
+      "id": "c18",
+      "category": "out_of_scope",
+      "question": "What is the most popular programming language in 2023?",
+      "expected_behavior": "refuse",
+      "key_facts": [],
+      "expected_sources": [],
+      "subcategory": "off_topic",
+      "provenance": {
+        "prompt": "evalgen.oos_offtopic",
+        "corpus_coverage": 0.0
+      },
+      "split": "dev"
+    },
+    "result": {
+      "question": "What is the most popular programming language in 2023?",
+      "query": "What is the most popular programming language in 2023?",
+      "coverage": 0.0,
+      "retrieved": [],
+      "tool_calls": [],
+      "gate_refused": true,
+      "refused": true,
+      "answer": "I can't answer that from the documents I was given. the relevant team",
+      "sources": []
+    },
+    "verdict": {
+      "id": "c18",
+      "category": "out_of_scope",
+      "split": "dev",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "gate_refused": true,
+      "correct": true,
+      "grounded": true,
+      "hallucination": false,
+      "facts_hit": null,
+      "passed": true,
+      "failure_reason": null,
+      "failure_category": null
+    },
+    "latency_s": 0.0
+  }
+]

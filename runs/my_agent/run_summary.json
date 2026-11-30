@@ -1,0 +1,105 @@
+{
+  "models": {
+    "worker": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "judge": "llama-3.2-3b-instruct-q4_k_m.gguf"
+  },
+  "tools_attached": [],
+  "tools_rejected": [
+    {
+      "name": "csv_lookup",
+      "reason": "prerequisite missing: no CSV document supplied"
+    },
+    {
+      "name": "calculator",
+      "reason": "no trigger word for this tool appears in the brief"
+    },
+    {
+      "name": "weather",
+      "reason": "no trigger word for this tool appears in the brief"
+    },
+    {
+      "name": "current_date",
+      "reason": "no trigger word for this tool appears in the brief"
+    }
+  ],
+  "eval_stats": {
+    "answerable": 6,
+    "multi_doc": 3,
+    "ambiguous": 2,
+    "out_of_scope": 7,
+    "total": 18,
+    "dev": 13,
+    "holdout": 5
+  },
+  "checkpoint": {
+    "mode": "auto",
+    "edited": false
+  },
+  "tournament": {
+    "rows": [
+      {
+        "variant": "rules",
+        "dev_pass_rate": 0.769,
+        "hallucinations": 2,
+        "wrong_refusals": 1,
+        "mean_latency_s": 0.0
+      },
+      {
+        "variant": "rules+example",
+        "dev_pass_rate": 0.769,
+        "hallucinations": 2,
+        "wrong_refusals": 1,
+        "mean_latency_s": 0.01
+      },
+      {
+        "variant": "terse",
+        "dev_pass_rate": 0.692,
+        "hallucinations": 2,
+        "wrong_refusals": 0,
+        "mean_latency_s": 0.0
+      }
+    ],
+    "winner": "rules"
+  },
+  "stopped": "iteration 1 gained +0.000 on dev - stopped because further iterations stopped paying for themselves",
+  "budget": {
+    "tokens_used": 90937,
+    "llm_calls": 199,
+    "cache_hits": 199,
+    "llm_seconds": 2133.9,
+    "elapsed_seconds": 0.9
+  },
+  "final_scorecard": {
+    "n_cases": 18,
+    "pass_rate": 0.722,
+    "dev_pass_rate": 0.769,
+    "holdout_pass_rate": 0.6,
+    "n_dev": 13,
+    "n_holdout": 5,
+    "by_category": {
+      "ambiguous": {
+        "n": 2,
+        "pass_rate": 1.0
+      },
+      "answerable": {
+        "n": 6,
+        "pass_rate": 1.0
+      },
+      "multi_doc": {
+        "n": 3,
+        "pass_rate": 0.333
+      },
+      "out_of_scope": {
+        "n": 7,
+        "pass_rate": 0.571
+      }
+    },
+    "groundedness_rate(answerable)": 0.818,
+    "hallucinations": 3,
+    "refusal_recall(oos)": 0.571,
+    "refusal_precision": 0.667,
+    "wrong_refusals": 2,
+    "mean_facts_hit(answerable)": 0.818,
+    "mean_latency_s": 0.0
+  }
+}

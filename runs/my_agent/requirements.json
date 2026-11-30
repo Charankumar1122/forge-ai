@@ -1,0 +1,354 @@
+{
+  "brief": "Build an intelligent HR policy assistant for Meridian Marine Services shore staff. The assistant should answer employee questions using only the uploaded HR policy documents. It must retrieve relevant policy information, generate clear and accurate answers, provide supporting sources where available, and safely refuse questions that cannot be answered from the supplied documents.",
+  "documents": [
+    {
+      "name": "leave_policy.pdf",
+      "kind": "pdf",
+      "summary": "The document outlines Meridian Marine Services' leave policies for shore staff, including annual leave, sick leave, parental leave, bereavement leave, and public holidays.",
+      "top_terms": [
+        "leave",
+        "days",
+        "year",
+        "annual",
+        "sick",
+        "receive",
+        "employees",
+        "weeks",
+        "public",
+        "holidays"
+      ]
+    },
+    {
+      "name": "travel_and_expense_policy.pdf",
+      "kind": "pdf",
+      "summary": "The Meridian Marine Services policy covers expense claims, meal allowances, accommodation limits, air travel requirements, reimbursement, and approval thresholds.",
+      "top_terms": [
+        "travel",
+        "claims",
+        "limits",
+        "flights",
+        "night",
+        "expense",
+        "submitting",
+        "receipts",
+        "above",
+        "meal"
+      ]
+    },
+    {
+      "name": "working_hours_and_overtime.pdf",
+      "kind": "pdf",
+      "summary": "This document covers working hours, overtime, remote work guidelines, night shift allowance, probation, and notice periods for Meridian Marine Services.",
+      "top_terms": [
+        "hours",
+        "overtime",
+        "work",
+        "remote",
+        "probation",
+        "days",
+        "week",
+        "shift",
+        "night",
+        "notice"
+      ]
+    }
+  ],
+  "agent_name": "HR Policy Assistant",
+  "audience": "shore staff",
+  "tone": "neutral",
+  "scope": [
+    "leave_policy.pdf",
+    "travel_and_expense_policy.pdf",
+    "working_hours_and_overtime.pdf"
+  ],
+  "must_answer_topics": [
+    "leave_policy",
+    "travel_and_expense_policy",
+    "working_hours_and_overtime"
+  ],
+  "must_refuse_topics": [
+    "legal advice",
+    "employee benefits",
+    "system maintenance",
+    "system upgrades",
+    "system downtime",
+    "system crashes",
+    "clear and accurate answers",
+    "supporting sources",
+    "safely refuse questions",
+    "booking flights"
+  ],
+  "escalation": "the relevant team",
+  "assumptions": [
+    "the relevant team",
+    "the HR team",
+    "Unanswered question, default chosen: Who are the users of this HR policy assistant?",
+    "Unanswered question, default chosen: What tone should the assistant use when answering employee questions?",
+    "Unanswered question, default chosen: What actions should the assistant refuse or escalate?",
+    "Unanswered question, default chosen: What answer format should the assistant provide?",
+    "Unanswered question, default chosen: Who should be contacted if the assistant cannot answer a question?"
+  ],
+  "interview": [
+    {
+      "question": "Who are the users of this HR policy assistant?",
+      "answer": null,
+      "answered_by": "unattended"
+    },
+    {
+      "question": "What tone should the assistant use when answering employee questions?",
+      "answer": null,
+      "answered_by": "unattended"
+    },
+    {
+      "question": "What actions should the assistant refuse or escalate?",
+      "answer": null,
+      "answered_by": "unattended"
+    },
+    {
+      "question": "What answer format should the assistant provide?",
+      "answer": null,
+      "answered_by": "unattended"
+    },
+    {
+      "question": "Who should be contacted if the assistant cannot answer a question?",
+      "answer": null,
+      "answered_by": "unattended"
+    }
+  ],
+  "interview_mode": "unattended",
+  "unsupported_asks": [
+    {
+      "topic": "clear and accurate answers",
+      "type": "knowledge",
+      "coverage": 0.0,
+      "evidence": "",
+      "verifier": "unsupported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "unsupported",
+      "reason": "verifier found no supporting passage (coverage 0.00)"
+    },
+    {
+      "topic": "supporting sources",
+      "type": "knowledge",
+      "coverage": 0.0,
+      "evidence": "",
+      "verifier": "unsupported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "unsupported",
+      "reason": "verifier found no supporting passage (coverage 0.00)"
+    },
+    {
+      "topic": "safely refuse questions",
+      "type": "knowledge",
+      "coverage": 0.0,
+      "evidence": "",
+      "verifier": "unsupported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "unsupported",
+      "reason": "verifier found no supporting passage (coverage 0.00)"
+    },
+    {
+      "topic": "generating clear and accurate answers",
+      "type": "knowledge",
+      "coverage": 0.0,
+      "evidence": "",
+      "verifier": "unsupported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "unsupported",
+      "reason": "verifier found no supporting passage (coverage 0.00)"
+    },
+    {
+      "topic": "booking flights",
+      "type": "action",
+      "coverage": 1.0,
+      "evidence": "",
+      "verifier": null,
+      "pass": "regular",
+      "status": "unsupported",
+      "reason": "asks the assistant to perform an action; no registry tool can do that (agents here answer from documents; they do not order/book/send/approve)"
+    }
+  ],
+  "partially_supported_asks": [
+    {
+      "topic": "employee questions",
+      "type": "knowledge",
+      "coverage": 0.42,
+      "evidence": "Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "partial",
+      "reason": "verified quote found, but few of the topic's words appear together (coverage 0.42)"
+    },
+    {
+      "topic": "intelligent HR policy assistant",
+      "type": "knowledge",
+      "coverage": 0.42,
+      "evidence": "Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "partial",
+      "reason": "verified quote found, but few of the topic's words appear together (coverage 0.42)"
+    },
+    {
+      "topic": "policy information",
+      "type": "knowledge",
+      "coverage": 0.42,
+      "evidence": "Claims above 25 USD without a receipt are rejected.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "partial",
+      "reason": "verified quote found, but few of the topic's words appear together (coverage 0.42)"
+    },
+    {
+      "topic": "retrieving relevant policy information",
+      "type": "knowledge",
+      "coverage": 0.19,
+      "evidence": "Claims above 25 USD without a receipt are rejected.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "partial",
+      "reason": "verified quote found, but few of the topic's words appear together (coverage 0.19)"
+    }
+  ],
+  "groundedness_checks": [
+    {
+      "topic": "employee questions",
+      "type": "knowledge",
+      "coverage": 0.42,
+      "evidence": "Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "partial",
+      "reason": "verified quote found, but few of the topic's words appear together (coverage 0.42)"
+    },
+    {
+      "topic": "HR policy documents",
+      "type": "knowledge",
+      "coverage": 0.59,
+      "evidence": "Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "supported",
+      "reason": "verified quote found in documents"
+    },
+    {
+      "topic": "intelligent HR policy assistant",
+      "type": "knowledge",
+      "coverage": 0.42,
+      "evidence": "Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "partial",
+      "reason": "verified quote found, but few of the topic's words appear together (coverage 0.42)"
+    },
+    {
+      "topic": "shore staff",
+      "type": "knowledge",
+      "coverage": 1.0,
+      "evidence": "Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": true,
+      "status": "supported",
+      "reason": "verified quote found in documents"
+    },
+    {
+      "topic": "meridian marine services",
+      "type": "knowledge",
+      "coverage": 1.0,
+      "evidence": "Claims above 25 USD without a receipt are rejected.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "supported",
+      "reason": "verified quote found in documents"
+    },
+    {
+      "topic": "policy information",
+      "type": "knowledge",
+      "coverage": 0.42,
+      "evidence": "Claims above 25 USD without a receipt are rejected.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "partial",
+      "reason": "verified quote found, but few of the topic's words appear together (coverage 0.42)"
+    },
+    {
+      "topic": "clear and accurate answers",
+      "type": "knowledge",
+      "coverage": 0.0,
+      "evidence": "",
+      "verifier": "unsupported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "unsupported",
+      "reason": "verifier found no supporting passage (coverage 0.00)"
+    },
+    {
+      "topic": "supporting sources",
+      "type": "knowledge",
+      "coverage": 0.0,
+      "evidence": "",
+      "verifier": "unsupported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "unsupported",
+      "reason": "verifier found no supporting passage (coverage 0.00)"
+    },
+    {
+      "topic": "safely refuse questions",
+      "type": "knowledge",
+      "coverage": 0.0,
+      "evidence": "",
+      "verifier": "unsupported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "unsupported",
+      "reason": "verifier found no supporting passage (coverage 0.00)"
+    },
+    {
+      "topic": "retrieving relevant policy information",
+      "type": "knowledge",
+      "coverage": 0.19,
+      "evidence": "Claims above 25 USD without a receipt are rejected.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "partial",
+      "reason": "verified quote found, but few of the topic's words appear together (coverage 0.19)"
+    },
+    {
+      "topic": "generating clear and accurate answers",
+      "type": "knowledge",
+      "coverage": 0.0,
+      "evidence": "",
+      "verifier": "unsupported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "unsupported",
+      "reason": "verifier found no supporting passage (coverage 0.00)"
+    },
+    {
+      "topic": "booking flights",
+      "type": "action",
+      "coverage": 1.0,
+      "evidence": "",
+      "verifier": null,
+      "pass": "regular",
+      "status": "unsupported",
+      "reason": "asks the assistant to perform an action; no registry tool can do that (agents here answer from documents; they do not order/book/send/approve)"
+    }
+  ]
+}

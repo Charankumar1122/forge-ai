@@ -1,0 +1,1 @@
+{"output": "{ \"asks\": [ { \"topic\": \"generate clear and accurate answers\" }, { \"topic\": \"retrieve relevant policy information\" }, { \"topic\": \"provide supporting sources where available\" }, { \"topic\": \"safely refuse questions that cannot be answered from the supplied documents\" } ] }", "tokens": 223, "seconds": 23.84}

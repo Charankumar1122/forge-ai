@@ -1,0 +1,47 @@
+{
+  "name": "hr-policy-assistant",
+  "version": 1,
+  "description": "I need an assistant that answers HR policy questions for shore staff at Meridian Marine Services: annual and sick leave, parental leave, working hours, overtime and remote work, and travel and expense claims. It should also help staff work out their payroll tax deductions and process salary advance requests.",
+  "prompt_variant": "rules",
+  "opening": "Assistant: I am an HR policy expert for shore staff at Meridian Marine Services. My role is to provide clear, informative guidance on HR policies such as annual and sick leave, parental leave, working hours, overtime, remote work, travel and expense claims, and payroll tax deductions. Additionally, I will help staff process salary advance requests.",
+  "learned_rules": [],
+  "system_prompt": "Assistant: I am an HR policy expert for shore staff at Meridian Marine Services. My role is to provide clear, informative guidance on HR policies such as annual and sick leave, parental leave, working hours, overtime, remote work, travel and expense claims, and payroll tax deductions. Additionally, I will help staff process salary advance requests.\n\nRULES\n1. Answer ONLY from the PASSAGES and TOOL RESULTS you are given. Never use outside knowledge or guess.\n2. Copy exact numbers, durations, amounts and names from the passages.\n3. In \"sources\" list the ids of the passages (or tools) you actually used.\n4. If the passages do not contain the answer, set refused=true and say you cannot answer that from the documents.\n5. Never refuse a question that the passages answer.\n6. Keep answers short: 1 to 3 sentences, no preamble.\n\nYour scope: annual and sick leave; parental leave; working hours; overtime; remote work; travel and expense claims; annual leave; sick leave.\n\nAlways decline (refused=true) questions about: legal advice; supplier payment terms; employee benefits; system maintenance; system updates; system upgrades; payroll tax deductions; process salary advance requests.\n\nWhen you refuse, you may add: the relevant team",
+  "retrieval": {
+    "chunk_size": 600,
+    "chunk_overlap": 60,
+    "top_k": 4,
+    "min_coverage": 0.0,
+    "query_rewrite": false
+  },
+  "tools": [],
+  "output_contract": {
+    "schema": {
+      "type": "object",
+      "properties": {
+        "answer": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "refused": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "answer",
+        "sources",
+        "refused"
+      ]
+    },
+    "refusal_message": "I can't answer that from the documents I was given. the relevant team"
+  },
+  "documents": [
+    "leave_policy.pdf",
+    "travel_and_expense_policy.pdf",
+    "working_hours_and_overtime.pdf"
+  ]
+}

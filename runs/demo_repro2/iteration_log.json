@@ -1,0 +1,47 @@
+[
+  {
+    "iteration": 0,
+    "definition_version": 1,
+    "scorecard": {
+      "n_cases": 17,
+      "pass_rate": 0.765,
+      "dev_pass_rate": 0.833,
+      "holdout_pass_rate": 0.6,
+      "n_dev": 12,
+      "n_holdout": 5,
+      "by_category": {
+        "ambiguous": {
+          "n": 2,
+          "pass_rate": 1.0
+        },
+        "answerable": {
+          "n": 6,
+          "pass_rate": 1.0
+        },
+        "multi_doc": {
+          "n": 3,
+          "pass_rate": 0.333
+        },
+        "out_of_scope": {
+          "n": 6,
+          "pass_rate": 0.667
+        }
+      },
+      "groundedness_rate(answerable)": 0.909,
+      "hallucinations": 2,
+      "refusal_recall(oos)": 0.667,
+      "refusal_precision": 0.8,
+      "wrong_refusals": 1,
+      "mean_facts_hit(answerable)": 0.864,
+      "mean_latency_s": 19.81
+    },
+    "changes": [],
+    "kept": true,
+    "failure_counts": {
+      "retrieval_miss": 0,
+      "wrong_refusal": 1,
+      "hallucination": 2,
+      "prompt_defect": 1
+    }
+  }
+]

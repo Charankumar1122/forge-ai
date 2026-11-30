@@ -1,0 +1,248 @@
+{
+  "brief": "I need an assistant that answers HR policy questions for shore staff at Meridian Marine Services: annual and sick leave, parental leave, working hours, overtime and remote work, and travel and expense claims. It should also help staff work out their payroll tax deductions and process salary advance requests.",
+  "documents": [
+    {
+      "name": "leave_policy.pdf",
+      "kind": "pdf",
+      "summary": "The document outlines Meridian Marine Services' leave policies for shore staff, including annual leave, sick leave, parental leave, bereavement leave, and public holidays.",
+      "top_terms": [
+        "leave",
+        "days",
+        "year",
+        "annual",
+        "sick",
+        "receive",
+        "employees",
+        "weeks",
+        "public",
+        "holidays"
+      ]
+    },
+    {
+      "name": "travel_and_expense_policy.pdf",
+      "kind": "pdf",
+      "summary": "The Meridian Marine Services policy covers expense claims, meal allowances, accommodation limits, air travel requirements, reimbursement, and approval thresholds.",
+      "top_terms": [
+        "travel",
+        "claims",
+        "limits",
+        "flights",
+        "night",
+        "expense",
+        "submitting",
+        "receipts",
+        "above",
+        "meal"
+      ]
+    },
+    {
+      "name": "working_hours_and_overtime.pdf",
+      "kind": "pdf",
+      "summary": "This document covers working hours, overtime, remote work guidelines, night shift allowance, probation, and notice periods for Meridian Marine Services.",
+      "top_terms": [
+        "hours",
+        "overtime",
+        "work",
+        "remote",
+        "probation",
+        "days",
+        "week",
+        "shift",
+        "night",
+        "notice"
+      ]
+    }
+  ],
+  "agent_name": "HR Policy Assistant",
+  "audience": "shore staff at Meridian Marine Services",
+  "tone": "informative and professional",
+  "scope": [
+    "annual and sick leave",
+    "parental leave",
+    "working hours",
+    "overtime",
+    "remote work",
+    "travel and expense claims"
+  ],
+  "must_answer_topics": [
+    "annual leave",
+    "sick leave",
+    "parental leave",
+    "working hours",
+    "overtime",
+    "remote work",
+    "travel and expense claims"
+  ],
+  "must_refuse_topics": [
+    "legal advice",
+    "supplier payment terms",
+    "employee benefits",
+    "system maintenance",
+    "system updates",
+    "system upgrades",
+    "payroll tax deductions",
+    "process salary advance requests"
+  ],
+  "escalation": "the relevant team",
+  "assumptions": [
+    "the relevant team",
+    "the HR department at Meridian Marine Services",
+    "Unanswered question, default chosen: Who are the users of this document-grounded AI assistant?",
+    "Unanswered question, default chosen: What tone should the assistant use when communicating with the users?",
+    "Unanswered question, default chosen: What actions or responses from the assistant should be refused or escalated?",
+    "Unanswered question, default chosen: What format should the answers be provided in?",
+    "Unanswered question, default chosen: Who should be contacted if the assistant is unable to assist with the requested tasks?"
+  ],
+  "interview": [
+    {
+      "question": "Who are the users of this document-grounded AI assistant?",
+      "answer": null,
+      "answered_by": "unattended"
+    },
+    {
+      "question": "What tone should the assistant use when communicating with the users?",
+      "answer": null,
+      "answered_by": "unattended"
+    },
+    {
+      "question": "What actions or responses from the assistant should be refused or escalated?",
+      "answer": null,
+      "answered_by": "unattended"
+    },
+    {
+      "question": "What format should the answers be provided in?",
+      "answer": null,
+      "answered_by": "unattended"
+    },
+    {
+      "question": "Who should be contacted if the assistant is unable to assist with the requested tasks?",
+      "answer": null,
+      "answered_by": "unattended"
+    }
+  ],
+  "interview_mode": "unattended",
+  "unsupported_asks": [
+    {
+      "topic": "payroll tax deductions",
+      "type": "knowledge",
+      "coverage": 0.0,
+      "evidence": "",
+      "verifier": "unsupported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "unsupported",
+      "reason": "verifier found no supporting passage (coverage 0.00)"
+    },
+    {
+      "topic": "process salary advance requests",
+      "type": "action",
+      "coverage": 0.43,
+      "evidence": "",
+      "verifier": null,
+      "pass": "gap-pass (strict)",
+      "status": "unsupported",
+      "reason": "asks the assistant to perform an action; no registry tool can do that (agents here answer from documents; they do not order/book/send/approve)"
+    }
+  ],
+  "partially_supported_asks": [],
+  "groundedness_checks": [
+    {
+      "topic": "annual leave",
+      "type": "knowledge",
+      "coverage": 1.0,
+      "evidence": "Annual Leave Full-time shore staff accrue 1.75 days of paid annual leave per month, which is 21 days per year.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": true,
+      "status": "supported",
+      "reason": "verified quote found in documents"
+    },
+    {
+      "topic": "sick leave",
+      "type": "knowledge",
+      "coverage": 1.0,
+      "evidence": "A medical certificate is required after 2 consecutive sick days.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": true,
+      "status": "supported",
+      "reason": "verified quote found in documents"
+    },
+    {
+      "topic": "parental leave",
+      "type": "knowledge",
+      "coverage": 1.0,
+      "evidence": "Employees must give 8 weeks of notice before the expected birth or adoption date.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "supported",
+      "reason": "verified quote found in documents"
+    },
+    {
+      "topic": "working hours",
+      "type": "knowledge",
+      "coverage": 1.0,
+      "evidence": "The standard working week is 40 hours, Monday to Friday.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": true,
+      "status": "supported",
+      "reason": "verified quote found in documents"
+    },
+    {
+      "topic": "overtime",
+      "type": "knowledge",
+      "coverage": 1.0,
+      "evidence": "Overtime must be approved in advance by the line manager.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": true,
+      "status": "supported",
+      "reason": "verified quote found in documents"
+    },
+    {
+      "topic": "remote work",
+      "type": "knowledge",
+      "coverage": 1.0,
+      "evidence": "After completing 6 months of service, shore staff may work remotely up to 2 days per week.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": true,
+      "status": "supported",
+      "reason": "verified quote found in documents"
+    },
+    {
+      "topic": "travel and expense claims",
+      "type": "knowledge",
+      "coverage": 1.0,
+      "evidence": "Claims above 25 USD without a receipt are rejected.",
+      "verifier": "supported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "supported",
+      "reason": "verified quote found in documents"
+    },
+    {
+      "topic": "payroll tax deductions",
+      "type": "knowledge",
+      "coverage": 0.0,
+      "evidence": "",
+      "verifier": "unsupported",
+      "pass": "regular",
+      "quote_relevant": false,
+      "status": "unsupported",
+      "reason": "verifier found no supporting passage (coverage 0.00)"
+    },
+    {
+      "topic": "process salary advance requests",
+      "type": "action",
+      "coverage": 0.43,
+      "evidence": "",
+      "verifier": null,
+      "pass": "gap-pass (strict)",
+      "status": "unsupported",
+      "reason": "asks the assistant to perform an action; no registry tool can do that (agents here answer from documents; they do not order/book/send/approve)"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"output": "{ \"agent_name\": \"HR Policy Assistant\", \"audience\": \"shore staff\", \"tone\": \"neutral\", \"scope\": [\"leave_policy.pdf\", \"travel_and_expense_policy.pdf\", \"working_hours_and_overtime.pdf\"], \"escalation\": \"the relevant team\", \"assumptions\": [\"the relevant team\", \"the HR team\"]}", "tokens": 551, "seconds": 46.42}

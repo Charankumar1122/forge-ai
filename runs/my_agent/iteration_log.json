@@ -1,0 +1,118 @@
+[
+  {
+    "iteration": 0,
+    "definition_version": 1,
+    "scorecard": {
+      "n_cases": 18,
+      "pass_rate": 0.722,
+      "dev_pass_rate": 0.769,
+      "holdout_pass_rate": 0.6,
+      "n_dev": 13,
+      "n_holdout": 5,
+      "by_category": {
+        "ambiguous": {
+          "n": 2,
+          "pass_rate": 1.0
+        },
+        "answerable": {
+          "n": 6,
+          "pass_rate": 1.0
+        },
+        "multi_doc": {
+          "n": 3,
+          "pass_rate": 0.333
+        },
+        "out_of_scope": {
+          "n": 7,
+          "pass_rate": 0.571
+        }
+      },
+      "groundedness_rate(answerable)": 0.818,
+      "hallucinations": 3,
+      "refusal_recall(oos)": 0.571,
+      "refusal_precision": 0.667,
+      "wrong_refusals": 2,
+      "mean_facts_hit(answerable)": 0.818,
+      "mean_latency_s": 0.0
+    },
+    "changes": [],
+    "kept": true,
+    "failure_counts": {
+      "retrieval_miss": 0,
+      "wrong_refusal": 2,
+      "hallucination": 3,
+      "prompt_defect": 0
+    }
+  },
+  {
+    "iteration": 1,
+    "definition_version": 2,
+    "scorecard": {
+      "n_cases": 18,
+      "pass_rate": 0.722,
+      "dev_pass_rate": 0.769,
+      "holdout_pass_rate": 0.6,
+      "n_dev": 13,
+      "n_holdout": 5,
+      "by_category": {
+        "ambiguous": {
+          "n": 2,
+          "pass_rate": 1.0
+        },
+        "answerable": {
+          "n": 6,
+          "pass_rate": 1.0
+        },
+        "multi_doc": {
+          "n": 3,
+          "pass_rate": 0.333
+        },
+        "out_of_scope": {
+          "n": 7,
+          "pass_rate": 0.571
+        }
+      },
+      "groundedness_rate(answerable)": 0.818,
+      "hallucinations": 3,
+      "refusal_recall(oos)": 0.571,
+      "refusal_precision": 0.667,
+      "wrong_refusals": 2,
+      "mean_facts_hit(answerable)": 0.818,
+      "mean_latency_s": 0.0
+    },
+    "changes": [
+      {
+        "category": "hallucination",
+        "lever": "prompt.learned_rule",
+        "from": null,
+        "to": "State only facts written in the passages; if a detail asked about is not written there, set refused=true.",
+        "why": "model draft rejected (too specific/duplicate/malformed) -> general rule from bank",
+        "addresses": [
+          "c15",
+          "c16"
+        ]
+      },
+      {
+        "category": "wrong_refusal",
+        "lever": "prompt.learned_rule",
+        "from": null,
+        "to": "Refuse only when no passage mentions the topic; if a passage contains the requested fact, answer with it.",
+        "why": "model draft rejected (too specific/duplicate/malformed) -> general rule from bank",
+        "addresses": [
+          "c07"
+        ]
+      }
+    ],
+    "score_before(dev)": 0.769,
+    "score_after(dev)": 0.769,
+    "score_before(all)": 0.722,
+    "score_after(all)": 0.722,
+    "kept": true,
+    "failure_counts": {
+      "retrieval_miss": 0,
+      "wrong_refusal": 2,
+      "hallucination": 3,
+      "prompt_defect": 0
+    }
+  }
+]
