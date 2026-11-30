@@ -1,0 +1,10 @@
+models/
+.git/
+.forgeai_cache/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.gguf
+runs/
+uploads/
+forgeai_backup/
