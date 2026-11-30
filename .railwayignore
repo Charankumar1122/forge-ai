@@ -5,6 +5,5 @@ models/
 .ruff_cache/
 __pycache__/
 *.gguf
-runs/
 uploads/
 forgeai_backup/
